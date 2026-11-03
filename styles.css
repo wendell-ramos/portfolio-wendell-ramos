@@ -1337,7 +1337,7 @@ h1 strong {
 .skill-groups {
   display: grid;
   margin-top: 18px;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -2230,11 +2230,15 @@ h1 strong {
     margin: 0;
   }
 
-  .skill-groups { grid-template-columns: 1fr; }
+  .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .task-button { max-width: 115px; }
 }
 
 @media (max-width: 520px) {
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+
   .desktop-icons {
     height: 118px;
     padding: 6px 7px 4px;
@@ -2654,6 +2658,13 @@ h1 strong {
 
   .welcome-content .terminal-card {
     display: none;
+  }
+}
+
+@media (max-height: 450px) and (max-width: 800px) {
+  .window[data-window="skills"] {
+    top: 8px;
+    max-height: calc(100% - 64px);
   }
 }
 
