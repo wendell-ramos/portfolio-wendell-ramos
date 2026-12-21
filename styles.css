@@ -100,11 +100,8 @@ button {
   height: 100%;
   overflow: hidden;
   background:
-    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px),
     radial-gradient(circle at 72% 38%, #334fba 0, transparent 36%),
     linear-gradient(145deg, #17235b 0%, #0e173f 100%);
-  background-size: 28px 28px, 28px 28px, auto, auto;
 }
 
 .desktop::after {
@@ -296,34 +293,6 @@ button {
   border: 2px solid #222;
 }
 
-.resume-icon {
-  width: 35px;
-  height: 43px;
-  margin-left: 4px;
-  color: white;
-  background: #d94242;
-  border: 2px solid #222;
-}
-
-.resume-icon::before {
-  content: "PDF";
-  position: absolute;
-  right: 2px;
-  bottom: 5px;
-  left: 2px;
-  font: 700 10px "IBM Plex Mono", monospace;
-  text-align: center;
-}
-
-.resume-icon::after {
-  content: "";
-  position: absolute;
-  top: -2px;
-  right: -2px;
-  border-top: 10px solid var(--navy);
-  border-left: 10px solid #f3aaaa;
-}
-
 .calendar-icon {
   width: 40px;
   height: 39px;
@@ -424,13 +393,6 @@ button {
   width: min(640px, 58vw);
 }
 
-.resume-window {
-  top: 5%;
-  left: 23%;
-  width: min(850px, 72vw);
-  height: min(760px, 84vh);
-}
-
 .events-window {
   top: 6%;
   left: 21%;
@@ -527,11 +489,7 @@ button {
   grid-template-columns: 1.15fr .85fr;
   align-items: center;
   gap: 44px;
-  background:
-    linear-gradient(rgba(30, 37, 91, .04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 37, 91, .04) 1px, transparent 1px),
-    var(--paper);
-  background-size: 18px 18px;
+  background: var(--paper);
 }
 
 .eyebrow {
@@ -651,6 +609,23 @@ h1 strong {
   gap: 34px;
 }
 
+.resume-actions {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.resume-actions .retro-button {
+  padding: 10px 4px;
+  color: var(--ink);
+  text-align: center;
+  text-decoration: none;
+}
+
+.resume-actions .primary {
+  color: white;
+}
+
 .profile-panel {
   align-self: start;
   padding: 18px;
@@ -742,16 +717,6 @@ h1 strong {
   display: inline;
 }
 
-.status-online::before {
-  content: "";
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 5px;
-  background: #16ad72;
-  border-radius: 50%;
-}
-
 .experience-note {
   margin-top: 20px;
   padding: 14px;
@@ -839,10 +804,6 @@ h1 strong {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
-  background-size: 14px 14px;
 }
 
 .preview-one { background: #0d1424; }
@@ -866,11 +827,7 @@ h1 strong {
 
 .preview-four::before {
   z-index: 2;
-  background:
-    linear-gradient(90deg, rgba(5, 8, 6, .2), transparent 60%),
-    linear-gradient(rgba(196, 255, 62, .08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(196, 255, 62, .08) 1px, transparent 1px);
-  background-size: auto, 14px 14px, 14px 14px;
+  background: linear-gradient(90deg, rgba(5, 8, 6, .2), transparent 60%);
 }
 
 .cover-client-badge {
@@ -907,11 +864,7 @@ h1 strong {
 
 .preview-five::before {
   z-index: 1;
-  background:
-    radial-gradient(circle at 16% 22%, rgba(124, 92, 255, .32), transparent 25%),
-    linear-gradient(rgba(124, 92, 255, .08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(124, 92, 255, .08) 1px, transparent 1px);
-  background-size: auto, 15px 15px, 15px 15px;
+  background: radial-gradient(circle at 16% 22%, rgba(124, 92, 255, .32), transparent 25%);
 }
 
 .preview-five .cover-number {
@@ -1467,59 +1420,11 @@ h1 strong {
   white-space: normal;
 }
 
-.resume-toolbar {
-  display: flex;
-  padding: 7px;
-  gap: 8px;
-  border-bottom: 1px solid #777;
-}
-
-.resume-toolbar a {
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.resume-toolbar a.primary {
-  color: white;
-}
-
-.resume-viewer {
-  position: relative;
-  min-height: 0;
-  flex: 1;
-  margin: 0 4px;
-  background: #555;
-  border: 2px inset white;
-}
-
-.resume-viewer iframe {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-.resume-viewer > p {
-  position: absolute;
-  inset: 20px;
-  color: white;
-  text-align: center;
-}
-
-.resume-viewer > p a {
-  color: var(--cyan);
-}
-
 .events-content {
   min-height: 0;
   padding: 34px 38px 48px;
   flex: 1;
-  background:
-    linear-gradient(rgba(30, 37, 91, .035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 37, 91, .035) 1px, transparent 1px),
-    var(--paper);
-  background-size: 18px 18px;
+  background: var(--paper);
 }
 
 .events-heading {
@@ -1967,22 +1872,6 @@ h1 strong {
   transform: rotate(45deg);
 }
 
-.menu-icon-pdf {
-  align-items: end;
-  padding-bottom: 4px;
-  color: white !important;
-  background: #d94242 !important;
-}
-
-.menu-icon-pdf::after {
-  content: "";
-  position: absolute;
-  top: -1px;
-  right: -1px;
-  border-top: 9px solid #f4b4b4;
-  border-left: 9px solid transparent;
-}
-
 .menu-icon-info,
 .menu-icon-calendar,
 .menu-icon-mail,
@@ -2156,15 +2045,6 @@ h1 strong {
     min-width: 0;
   }
 
-  .resume-window {
-    top: 126px;
-    left: 6px;
-    width: calc(100% - 12px);
-    height: calc(100% - 183px);
-    max-height: none;
-    min-width: 0;
-  }
-
   .events-window {
     top: 126px;
     left: 6px;
@@ -2217,8 +2097,15 @@ h1 strong {
     grid-template-columns: 1fr;
   }
 
+  .resume-actions {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(auto-fit, minmax(min(136px, 100%), 1fr));
+    margin-top: 0;
+  }
+
   .profile-panel {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
     align-items: center;
     gap: 20px;
     text-align: left;
@@ -2252,11 +2139,6 @@ h1 strong {
   .notepad-window {
     top: 122px;
     max-height: calc(100% - 178px);
-  }
-
-  .resume-window {
-    top: 122px;
-    height: calc(100% - 178px);
   }
 
   .events-window {
@@ -2434,10 +2316,6 @@ h1 strong {
     height: 8px;
   }
 
-  .menu-icon-pdf {
-    padding-bottom: 3px;
-  }
-
   .start-divider {
     margin: 4px 7px;
   }
@@ -2529,7 +2407,6 @@ h1 strong {
     max-height: calc(100% - 178px);
   }
 
-  .resume-window,
   .events-window {
     top: 124px;
     height: calc(100% - 178px);
@@ -2546,15 +2423,6 @@ h1 strong {
   .contact-links a {
     grid-template-columns: 34px minmax(0, 1fr) 14px;
     padding: 10px 8px;
-  }
-
-  .resume-toolbar {
-    flex-wrap: wrap;
-  }
-
-  .resume-toolbar .retro-button {
-    flex: 1 1 140px;
-    text-align: center;
   }
 
   .system-tray {
@@ -2589,8 +2457,7 @@ h1 strong {
   .projects-window,
   .contact-window,
   .notepad-window,
-  .events-window,
-  .resume-window {
+  .events-window {
     top: 8px;
     max-height: calc(100% - 59px);
   }
@@ -2599,8 +2466,7 @@ h1 strong {
     height: calc(100% - 67px);
   }
 
-  .events-window,
-  .resume-window {
+  .events-window {
     height: calc(100% - 59px);
   }
 
@@ -2650,6 +2516,12 @@ h1 strong {
   }
 }
 
+@media (max-height: 490px) and (min-width: 801px) {
+  .welcome-window {
+    left: max(19%, 200px);
+  }
+}
+
 @media (max-height: 450px) and (min-width: 801px) {
   .welcome-content {
     grid-template-columns: minmax(0, 1fr);
@@ -2662,6 +2534,8 @@ h1 strong {
 }
 
 @media (max-height: 450px) and (max-width: 800px) {
+  .window[data-window="about"],
+  .window[data-window="readme"],
   .window[data-window="skills"] {
     top: 8px;
     max-height: calc(100% - 64px);

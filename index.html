@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=habilidades-20261102-2">
+  <link rel="stylesheet" href="styles.css?v=1.4.1">
 </head>
 <body>
   <div class="boot-screen" id="boot-screen" aria-hidden="true">
@@ -59,10 +59,6 @@
         <span class="icon-art mail-icon" aria-hidden="true"></span>
         <span>Contato</span>
       </button>
-      <button class="desktop-icon" data-open="resume" type="button">
-        <span class="icon-art resume-icon" aria-hidden="true"></span>
-        <span>Currículo.pdf</span>
-      </button>
       <button class="desktop-icon" data-open="readme" type="button">
         <span class="icon-art text-icon" aria-hidden="true"></span>
         <span>LEIA-ME.txt</span>
@@ -91,7 +87,7 @@
           <p>Crio sistemas web, aplicações e automações para transformar processos em soluções eficientes e organizadas.</p>
           <div class="welcome-actions">
             <button class="retro-button primary" data-open="projects" type="button">Explorar projetos</button>
-            <button class="retro-button" data-open="resume" type="button">Ver currículo</button>
+            <button class="retro-button" data-open="about" type="button">Sobre mim</button>
             <button class="retro-button" data-open="contact" type="button">Falar comigo</button>
           </div>
         </div>
@@ -104,7 +100,7 @@
           </div>
         </div>
       </div>
-      <footer class="window-status">7 objetos | Clique nos atalhos para explorar</footer>
+      <footer class="window-status">6 objetos | Clique nos atalhos para explorar</footer>
     </section>
 
     <section class="window content-window" data-window="about" aria-label="Sobre mim">
@@ -126,21 +122,24 @@
             <small>Desenvolvedor de Sistemas</small>
             <small>Sistemas de Informação | Toledo Prudente</small>
           </div>
+          <div class="resume-actions">
+            <a class="retro-button primary" href="assets/curriculo-wendell-ramos.pdf?v=20261130" target="_blank" rel="noreferrer">Ver currículo</a>
+            <a class="retro-button" href="assets/curriculo-wendell-ramos.pdf?v=20261130" download="Curriculo-Wendell-Ramos.pdf">Baixar currículo</a>
+          </div>
         </aside>
         <article>
           <p class="eyebrow">C:\USERS\WENDELL\SOBRE</p>
-          <h2>Tecnologia aplicada a problemas reais.</h2>
-          <p>Curso Sistemas de Informação na Toledo Prudente Centro Universitário e busco atuar com desenvolvimento de sistemas, programação e automação de processos. Tenho experiência prática na criação de automações e na melhoria de rotinas com programação, Excel e outras ferramentas tecnológicas.</p>
+          <h2>Transformo ideias em soluções digitais.</h2>
+          <p>Sou desenvolvedor de software e estudante de Sistemas de Informação na Toledo Prudente. Tenho experiência no desenvolvimento de aplicações web, sistemas personalizados e automação de processos.</p>
+          <p>Gosto de entender problemas, explorar novas tecnologias e construir soluções que unam funcionalidade, desempenho e uma boa experiência para o usuário.</p>
           <div class="info-grid">
             <div><span>Localização</span><strong>Presidente Prudente - SP</strong></div>
-            <div><span>Status</span><strong class="status-online">Disponível</strong></div>
+            <div><span>Idade</span><strong><span id="current-age">21</span> anos</strong></div>
             <div><span>Formação</span><strong>Sistemas de Informação - 6º termo</strong></div>
             <div><span>Instituição de ensino</span><strong>Toledo Prudente Centro Universitário</strong></div>
-            <div><span>Idade</span><strong><span id="current-age">20</span> anos</strong></div>
-            <div><span>Idiomas</span><strong>Português nativo / Inglês intermediário</strong></div>
           </div>
           <div class="experience-note">
-            <span>EXPERIÊNCIA RECENTE</span>
+            <span>EXPERIÊNCIA PROFISSIONAL</span>
             <strong>Estagiário - Magalhães e Grangeiro LTDA</strong>
             <div class="experience-period">Período: <time datetime="2025-05-27">27/05/2025</time> - <time datetime="2026-03-18">18/03/2026</time></div>
             <p>Automação de sistemas, cálculos e processos, aplicando programação, Excel e conhecimentos acadêmicos às rotinas da empresa.</p>
@@ -484,26 +483,6 @@
       <footer class="window-status">5 eventos registrados | Ordem: mais recente primeiro</footer>
     </section>
 
-    <section class="window resume-window" data-window="resume" aria-label="Currículo de Wendell Ramos">
-      <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">PDF</span><span>Currículo - Wendell Ramos.pdf</span></div>
-        <div class="window-controls">
-          <button data-action="minimize" aria-label="Minimizar">_</button>
-          <button data-action="maximize" aria-label="Maximizar">□</button>
-          <button data-action="close" aria-label="Fechar">×</button>
-        </div>
-      </header>
-      <div class="resume-toolbar">
-        <a class="retro-button primary" href="assets/curriculo-wendell-ramos.pdf?v=20261130" target="_blank" rel="noreferrer">Abrir em nova guia</a>
-        <a class="retro-button" href="assets/curriculo-wendell-ramos.pdf?v=20261130" download="Curriculo-Wendell-Ramos.pdf">Baixar currículo</a>
-      </div>
-      <div class="resume-viewer">
-        <iframe src="assets/curriculo-wendell-ramos.pdf?v=20261130#view=FitH" title="Visualização do currículo de Wendell Ramos"></iframe>
-        <p>Seu navegador não exibiu o PDF. <a href="assets/curriculo-wendell-ramos.pdf?v=20261130" target="_blank">Abra o currículo aqui.</a></p>
-      </div>
-      <footer class="window-status">Currículo profissional | PDF</footer>
-    </section>
-
     <section class="window notepad-window" data-window="readme" aria-label="Leia-me">
       <header class="window-titlebar">
         <div class="window-title"><span class="mini-icon">▤</span><span>LEIA-ME.txt - Bloco de notas</span></div>
@@ -518,10 +497,10 @@
         <p>WR PORTFOLIO - WENDELL RAMOS</p>
         <p>============================</p>
         <p>Bem-vindo ao meu portfólio interativo, inspirado em sistemas antigos.</p>
-        <p>Explore os atalhos ou o menu Iniciar para conhecer meus projetos, habilidades, eventos, currículo e contato.</p>
-        <p>Novidades: projeto Divina Salsa, visita técnica à Unimed Prudente e ajustes para diferentes tamanhos de tela.</p>
+        <p>Use os atalhos ou o menu Iniciar para explorar meus projetos, eventos e habilidades.</p>
+        <p>Novidades: visual sem a grade de fundo e uma nova apresentação em Sobre mim. Lá você também pode abrir ou baixar meu currículo em PDF.</p>
         <p>Endereço oficial: <a href="https://wendellramos.com.br/" target="_blank" rel="noreferrer">wendellramos.com.br</a></p>
-        <p>Versão: 1.4.0<br>Última atualização: 02/11/2026</p>
+        <p>Versão: 1.4.1<br>Última atualização: 21/12/2026</p>
       </div>
     </section>
 
@@ -537,7 +516,6 @@
         <button data-open="events" type="button"><span class="menu-icon menu-icon-calendar">16</span> Eventos</button>
         <button data-open="skills" type="button"><span class="menu-icon menu-icon-skill"></span> Habilidades</button>
         <button data-open="contact" type="button"><span class="menu-icon menu-icon-mail">@</span> Contato</button>
-        <button data-open="resume" type="button"><span class="menu-icon menu-icon-pdf">PDF</span> Currículo</button>
         <div class="start-divider"></div>
         <button data-open="readme" type="button"><span class="menu-icon menu-icon-help">?</span> Ajuda</button>
       </div>

@@ -16,7 +16,6 @@ const windowNames = {
   events: "Eventos",
   skills: "Habilidades",
   contact: "Contato",
-  resume: "Currículo",
   readme: "LEIA-ME.txt"
 };
 
