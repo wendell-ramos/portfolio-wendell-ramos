@@ -1,0 +1,64 @@
+.contact .privacy-settings {
+  display: block;
+  margin-top: 20px;
+  padding: 6px 0;
+  border: none;
+  color: inherit;
+  background: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.privacy-notice {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  width: min(370px, calc(100% - 24px));
+  max-height: calc(100dvh - 68px);
+  overflow: auto;
+  box-sizing: border-box;
+  background: #f8f8f4;
+  color: #172244;
+  border: 2px outset #eee;
+  box-shadow: 3px 4px 0 #08163940;
+  font: 13px/1.45 Inter, Arial, sans-serif;
+}
+
+.privacy-notice strong {
+  display: block;
+  padding: 5px 12px;
+  color: white;
+  background: linear-gradient(100deg, #142457, #3157d5);
+}
+
+.privacy-notice p {
+  margin: 10px 12px;
+  font: inherit;
+  color: inherit;
+}
+
+.privacy-notice .privacy-status { font-weight: 600; }
+
+.privacy-notice div {
+  display: flex;
+  gap: 8px;
+  margin: 0 12px 12px;
+}
+
+.privacy-notice button {
+  flex: 1;
+  padding: 8px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: #e4e4dd;
+  border: 2px outset #fff;
+  cursor: pointer;
+}
+
+.privacy-notice button:hover,
+.privacy-notice button:focus-visible {
+  color: white;
+  background: #2449be;
+}
