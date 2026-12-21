@@ -360,16 +360,19 @@ button {
   white-space: nowrap;
 }
 
-.mini-icon {
+.mini-icon,
+.start-profile > span,
+.start-logo {
   display: grid;
-  width: 21px;
-  height: 21px;
   place-items: center;
   flex: 0 0 auto;
-  color: var(--navy);
-  font: 700 10px "IBM Plex Mono", monospace;
-  background: var(--cyan);
-  border: 1px solid white;
+  color: white;
+  background: var(--blue);
+}
+
+.mini-icon {
+  width: 21px;
+  height: 21px;
 }
 
 .window-controls {
@@ -886,14 +889,18 @@ h1 strong {
 .project-preview {
   position: relative;
   display: grid;
-  height: clamp(186px, 18cqi, 214px);
+  height: clamp(144px, 15cqi, 172px);
   flex-shrink: 0;
   place-items: center;
   overflow: hidden;
   border-bottom: 1px solid #bbb;
 }
 
-.preview-five, .preview-one, .preview-two { padding-top: 32px; }
+.preview-five, .preview-one, .preview-two { padding-top: 28px; }
+
+.project-preview :is(.cover-portfy, .cover-window) {
+  zoom: .8;
+}
 
 .project-preview::before {
   content: "";
@@ -1278,7 +1285,7 @@ h1 strong {
 .project-info {
   display: flex;
   flex: 1;
-  padding: 16px;
+  padding: 14px;
   flex-direction: column;
 }
 
@@ -1302,7 +1309,7 @@ h1 strong {
 
 .tags {
   display: flex;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   flex-wrap: wrap;
   gap: 5px;
 }
@@ -1958,15 +1965,8 @@ h1 strong {
 }
 
 .start-profile > span {
-  display: grid;
   width: 42px;
   height: 42px;
-  place-items: center;
-  color: var(--navy);
-  font-size: 17px;
-  font-weight: 700;
-  background: var(--cyan);
-  border: 2px solid white;
 }
 
 .start-profile strong,
@@ -2046,14 +2046,8 @@ h1 strong {
 }
 
 .start-logo {
-  display: grid;
   width: 24px;
   height: 24px;
-  place-items: center;
-  color: white;
-  font-size: 11px;
-  font-weight: 700;
-  background: var(--blue);
 }
 
 .task-divider {
@@ -2526,10 +2520,6 @@ h1 strong {
   .events-window {
     top: 124px;
     height: calc(100% - 178px);
-  }
-
-  .project-info {
-    padding: 14px;
   }
 
   .contact-links a {
