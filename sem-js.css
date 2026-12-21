@@ -1,0 +1,26 @@
+/* Linear reading order when interactive windows are unavailable. */
+html, body, .desktop {
+  height: auto;
+  overflow: visible;
+}
+
+.boot-screen, .desktop-brand, .desktop-icons, .window-controls,
+.window-menu, .welcome-actions, .project-views, .taskbar, .window-status,
+.window.notepad-window, .window.settings-window, .timeline-photo::after {
+  display: none;
+}
+
+.desktop .window:not(.notepad-window, .settings-window) {
+  display: block;
+  position: static;
+  width: min(960px, 96%);
+  min-width: 0;
+  height: auto;
+  max-height: none;
+  margin: 16px auto;
+  animation: none;
+}
+
+.window-titlebar, .timeline-photo { cursor: default; }
+.window-titlebar { touch-action: auto; }
+.window-content { overflow: visible; }

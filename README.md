@@ -1,156 +1,73 @@
 <div align="center">
 
-# Wendell Ramos | Portfolio
+# Wendell Ramos | Portfólio
 
-### Portfolio pessoal interativo inspirado em uma area de trabalho retro
+**Uma área de trabalho retrô para explorar meus projetos, experiências e habilidades.**
 
-[![Acessar portfolio](https://img.shields.io/badge/Acessar%20portfolio-3157D5?style=for-the-badge&logo=githubpages&logoColor=white)](https://wendellramos.com.br/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wendellramos10/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wendell-ramos)
+[Portfólio publicado](https://wendellramos.com.br/) · [LinkedIn](https://www.linkedin.com/in/wendellramos10/) · [GitHub](https://github.com/wendell-ramos)
 
 </div>
 
----
+## O projeto
 
-## Sobre o projeto
+O portfólio funciona como um desktop clássico: cada atalho abre uma janela, e a barra de tarefas permite alternar entre elas. Desenvolvi a interface com HTML, CSS e JavaScript, sem frameworks ou etapa de compilação.
 
-Este repositorio contem meu portfolio pessoal, desenvolvido como uma experiencia interativa inspirada em interfaces classicas de desktop.
+**Versão 2.0.0** · [Criação de sites em Presidente Prudente](https://wendellramos.com.br/sites-em-presidente-prudente/)
 
-Em vez de uma pagina convencional, o visitante pode explorar atalhos, abrir janelas, utilizar o menu Iniciar e navegar pelas diferentes areas do meu perfil profissional.
+## Como explorar
 
-O projeto apresenta minha trajetoria como estudante de **Sistemas de Informacao**, experiencias profissionais, habilidades tecnicas, projetos desenvolvidos e eventos dos quais participei.
-
-## Funcionalidades
-
-- Interface inspirada em um desktop retro
-- Janelas arrastaveis, minimizaveis e maximizaveis
-- Menu Iniciar e barra de tarefas funcionais
-- Apresentacao profissional e experiencia recente
-- Projetos com capas personalizadas, selos de status e links externos
-- Linha do tempo de eventos em ordem cronologica
-- Fotos de eventos com visualizacao ampliada
-- Visualizacao e download do curriculo em PDF
-- Contatos por e-mail, WhatsApp, LinkedIn e GitHub
-- Idade atualizada automaticamente
-- Layout responsivo para desktop, notebook, tablet e celular
-
-## Projetos apresentados
-
-### Divina Salsa
-
-Site institucional desenvolvido para o Divina Salsa Restaurante, em Palhoca/SC. Reune apresentacao dos ambientes, cardapio, reservas pelo WhatsApp e pedidos no iFood, com identidade visual personalizada e layout responsivo. Inclui painel para a equipe gerenciar conteudos, fotos e horarios sem alterar o codigo.
-
-**Tecnologias:** Next.js, React, TypeScript, Cloudflare Pages, Pages Functions, D1 e R2.
-
-[Acessar projeto](https://divinasalsa.com.br/)
-
-### Edvaldo Films
-
-Portfolio audiovisual desenvolvido para um filmmaker de Joao Pessoa/PB. A experiencia e responsiva, orientada a video e apresenta trabalhos de Reels, comerciais, lifestyle e captacao aerea, com cases detalhados, filtros por categoria e dominio proprio.
-
-**Tecnologias:** React, JavaScript, Vite, Cloudflare, DNS e dominio proprio.
-
-[Acessar projeto](https://edvaldofilms.com.br/)
-
-### Portfy
-
-Builder web para criacao de portfolios interativos e personalizaveis. O projeto esta em desenvolvimento e possui fluxo guiado em seis etapas, quatro templates para desenvolvedores, personalizacao visual, secoes reordenaveis e salvamento automatico do rascunho no navegador.
-
-**Tecnologias:** React 19, TypeScript, Vite, IndexedDB, Lucide React, CSS, Oxlint e GitHub Pages.
-
-[Acessar prototipo](https://wendell-ramos.github.io/GeradorPortfolios/)
-
-### FinControl
-
-Sistema web de controle financeiro pessoal com dashboard, receitas, despesas, metas e categorias. O projeto foi migrado para uma arquitetura mais simples e estavel na Cloudflare, com frontend no Pages, backend em Pages Functions, API em `/api` e banco Cloudflare D1.
-
-**Tecnologias:** Cloudflare Pages, Pages Functions, Cloudflare D1, SQL, JavaScript e migrations.
-
-[Acessar projeto](https://fincontrol-2os.pages.dev/)
-
-### Sistema de Pericia Contabil
-
-Sistema web para gestao de atividades de pericia contabil, com autenticacao, permissoes, acompanhamento de tarefas e fluxo de analise. A hospedagem esta em revisao apos o encerramento da assinatura da Azure.
-
-**Tecnologias:** C#, ASP.NET MVC, Entity Framework e PostgreSQL.
-
-## Competencias apresentadas
-
-- **Front-end:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite e Canvas
-- **Back-end e aplicacoes:** Node.js, C#, ASP.NET MVC, Pages Functions, WPF, Python e Entity Framework
-- **Dados e infraestrutura:** SQL Server, PostgreSQL, IndexedDB, Cloudflare D1, R2, Supabase, Azure, Cloudflare Pages, DNS e dominios proprios
-- **Ferramentas:** Git, GitHub, GitHub Pages, Wrangler, Excel e VBA
-
-## Eventos e experiencias
-
-A linha do tempo do portfolio registra experiencias que contribuiram para minha formacao:
-
-- **16/10/2026:** visita tecnica a Unimed Presidente Prudente
-- **16/05/2026:** 1o Hackathon da Empresa Junior Fatec Presidente Prudente
-- **14/05/2026:** 1o GDG Lightning Talks
-- **15/04/2026:** Jornada Academica de Tecnologia: abordagem AI First
-- **16/10/2024:** visita tecnica a Cobmais
-
-## Tecnologias utilizadas no portfolio
-
-| Tecnologia | Aplicacao |
+| Atalho | O que você encontra |
 | --- | --- |
-| HTML5 | Estrutura e conteudo semantico |
-| CSS3 | Identidade visual, capas dos projetos, animacoes e responsividade |
-| JavaScript | Janelas, barra de tarefas, relogio, idade e visualizador de imagens |
-| Git | Versionamento do projeto |
-| GitHub Pages | Publicacao do portfolio |
+| Sobre mim | Apresentação, formação, experiência e currículo em PDF para abrir ou baixar. |
+| Meus projetos | Capas e descrições na grade ou uma lista compacta com tecnologias, status e links. |
+| Eventos | Linha do tempo do mais recente ao mais antigo, com fotos ampliáveis. |
+| Habilidades | Tecnologias organizadas em seis áreas. |
+| Contato | E-mail, WhatsApp, LinkedIn e GitHub. |
+| LEIA-ME.txt | Guia rápido de navegação. |
 
-O portfolio foi desenvolvido sem frameworks ou bibliotecas JavaScript, utilizando recursos nativos da web.
+Clique com o botão direito no fundo para mostrar a área de trabalho, atualizar a página ou consultar as propriedades do sistema.
 
-Publicado no GitHub Pages com dominio proprio **[wendellramos.com.br](https://wendellramos.com.br/)** e HTTPS. As tecnologias dos projetos apresentados nao devem ser confundidas com a stack deste portfolio.
+## Projetos em destaque
+
+| Projeto | Proposta | Tecnologias principais |
+| --- | --- | --- |
+| [Divina Salsa](https://divinasalsa.com.br/) | Site de restaurante com cardápio, reservas e painel de conteúdo. | Next.js, React, TypeScript, Cloudflare, D1 e R2 |
+| [Edvaldo Films](https://edvaldofilms.com.br/) | Portfólio audiovisual com galeria de vídeos e filtros por categoria. | React, JavaScript, Vite e Cloudflare |
+| [Portfy](https://wendell-ramos.github.io/GeradorPortfolios/) | Gerador de portfólios com quatro modelos. Protótipo em desenvolvimento. | React 19, TypeScript, Vite e IndexedDB |
+| [FinControl](https://fincontrol-2os.pages.dev/) | Controle financeiro com receitas, despesas, metas e categorias. | Cloudflare Pages, Pages Functions, D1 e SQL |
+| Perícia Contábil | Gestão de tarefas, permissões e análises. Hospedagem em revisão. | C#, ASP.NET MVC, Entity Framework e PostgreSQL |
+
+## Eventos
+
+- **16/10/2026** · Visita técnica à Unimed Presidente Prudente
+- **16/05/2026** · 1º Hackathon da Empresa Júnior Fatec Presidente Prudente
+- **14/05/2026** · 1º GDG Lightning Talks
+- **15/04/2026** · Jornada Acadêmica de Tecnologia: abordagem AI First
+- **16/10/2024** · Visita técnica à Cobmais
+
+## Interface e acessibilidade
+
+- A abertura pode ser pulada com um toque ou uma tecla. A preferência do sistema por movimento reduzido desativa a abertura e a digitação animada.
+- No celular, os atalhos ocupam duas linhas. A barra de tarefas prioriza os ícones quando falta espaço.
+- As janelas podem ser arrastadas, minimizadas e maximizadas. Conteúdos longos têm rolagem interna.
+- Fotos de eventos abrem com clique, toque, Enter ou Espaço. Esc fecha a foto e devolve o foco à imagem original.
+- As imagens das janelas secundárias usam carregamento sob demanda.
 
 ## Estrutura
 
-```text
-portfolio-wendell-ramos/
-|-- assets/
-|   |-- curriculo-wendell-ramos.pdf
-|   |-- evento-ai-first-toledo-2026.jpeg
-|   |-- evento-gdg-lightning-talks-2026.jpeg
-|   |-- evento-hackathon-fatec-2026.jpeg
-|   |-- evento-visita-cobmais-2024.jpeg
-|   |-- evento-visita-unimed-2026.jpg
-|   |-- logo-divina-salsa.png
-|   |-- projeto-divina-salsa.webp
-|   |-- projeto-edvaldo-films.png
-|   `-- wendell-perfil.png
-|-- index.html
-|-- CNAME
-|-- script.js
-|-- styles.css
-`-- README.md
-```
-
-## Responsividade
-
-A interface foi adaptada para diferentes dimensoes:
-
-- Em desktops, os atalhos sao distribuidos de acordo com a altura disponivel.
-- Em telas menores, os atalhos sao organizados em duas linhas para evitar rolagem horizontal.
-- As janelas respeitam a area util acima da barra de tarefas.
-- A grade de projetos se adapta para desktop, notebook, tablet e celular.
-- A janela de habilidades foi compactada para evitar rolagem em telas maiores.
-
-As verificacoes locais incluem onze resolucoes, de celulares pequenos a monitores Full HD, incluindo orientacao horizontal. Foram feitas inspecoes visuais e medicoes de overflow nas janelas e no menu Iniciar. Conteudos longos mantem rolagem vertical; esses testes em navegador nao substituem validacao em dispositivos fisicos.
+| Arquivo | Responsabilidade |
+| --- | --- |
+| [index.html](index.html) | Conteúdo, atalhos, janelas, menus e metadados. |
+| [styles.css](styles.css) | Aparência, animações e layouts responsivos. |
+| [script.js](script.js) | Navegação, janelas, relógio, idade e visualizador de fotos. |
+| [assets/](assets/) | Ícones em SVG, papel de parede, fotos, capas e currículo. |
+| [sites-em-presidente-prudente/](sites-em-presidente-prudente/) | Página de serviços, exemplos de trabalhos e orçamento por WhatsApp. |
+| [sem-js.css](sem-js.css) | Leitura do conteúdo sem JavaScript. |
+| [sitemap.xml](sitemap.xml) e [robots.txt](robots.txt) | URLs públicas e indicação do mapa do site para buscadores. |
+| [CNAME](CNAME) | Domínio personalizado do GitHub Pages. |
 
 ## Autor
 
-**Wendell Ramos**  
-Estudante de Sistemas de Informacao e desenvolvedor de sistemas.
+**Wendell Ramos** · Desenvolvedor de software e estudante de Sistemas de Informação na Toledo Prudente.
 
-- [Portfolio](https://wendellramos.com.br/)
-- [LinkedIn](https://www.linkedin.com/in/wendellramos10/)
-- [GitHub](https://github.com/wendell-ramos)
-- [E-mail](mailto:wendellnascimentoramos@gmail.com)
-
----
-
-<div align="center">
-  Desenvolvido por Wendell Ramos.
-</div>
+[Entrar em contato](mailto:wendellnascimentoramos@gmail.com)

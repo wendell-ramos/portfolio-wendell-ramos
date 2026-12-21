@@ -1,4 +1,6 @@
 const windows = [...document.querySelectorAll(".window")];
+const desktop = document.querySelector("#desktop");
+const desktopMenu = document.querySelector("#desktop-menu");
 const startMenu = document.querySelector("#start-menu");
 const startButton = document.querySelector("#start-button");
 const taskButtons = document.querySelector("#task-buttons");
@@ -7,7 +9,8 @@ const imageLightbox = document.querySelector("#image-lightbox");
 const lightboxImage = imageLightbox.querySelector("img");
 const lightboxCaption = imageLightbox.querySelector("figcaption");
 const lightboxClose = imageLightbox.querySelector(".lightbox-close");
-let topZIndex = 20;
+let lightboxTrigger;
+const windowStack = [];
 
 const windowNames = {
   welcome: "Bem-vindo",
@@ -16,20 +19,31 @@ const windowNames = {
   events: "Eventos",
   skills: "Habilidades",
   contact: "Contato",
-  readme: "LEIA-ME.txt"
+  readme: "LEIA-ME.txt",
+  settings: "Propriedades"
 };
 
 function getWindow(name) {
   return document.querySelector(`[data-window="${name}"]`);
 }
 
-function bringToFront(windowElement) {
-  topZIndex += 1;
-  windowElement.style.zIndex = topZIndex;
+function updateStack(windowElement, visible) {
+  const index = windowStack.indexOf(windowElement);
+  if (index !== -1) windowStack.splice(index, 1);
+  if (visible) windowStack.push(windowElement);
 
-  document.querySelectorAll(".task-button").forEach((button) => {
-    button.classList.toggle("is-active", button.dataset.task === windowElement.dataset.window);
+  const active = windowStack.at(-1);
+  windows.forEach((item) => item.classList.toggle("is-active", item === active));
+  windowStack.forEach((item, i) => { item.style.zIndex = 20 + i; });
+  taskButtons.querySelectorAll(".task-button").forEach((button) => {
+    const selected = button.dataset.task === active?.dataset.window;
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
   });
+}
+
+function bringToFront(windowElement) {
+  if (windowStack.at(-1) !== windowElement) updateStack(windowElement, true);
 }
 
 function ensureTaskButton(name) {
@@ -40,7 +54,14 @@ function ensureTaskButton(name) {
   button.type = "button";
   button.className = "task-button";
   button.dataset.task = name;
-  button.textContent = windowNames[name];
+  button.title = windowNames[name];
+  button.setAttribute("aria-label", windowNames[name]);
+  const icon = getWindow(name).querySelector(".window-title > :first-child").cloneNode(true);
+  icon.setAttribute("aria-hidden", "true");
+  const label = document.createElement("span");
+  label.className = "task-label";
+  label.textContent = windowNames[name];
+  button.append(icon, label);
   button.addEventListener("click", () => {
     const windowElement = getWindow(name);
     const isActive = button.classList.contains("is-active");
@@ -48,9 +69,7 @@ function ensureTaskButton(name) {
     if (isActive && !windowElement.classList.contains("is-minimized")) {
       minimizeWindow(windowElement);
     } else {
-      windowElement.classList.add("is-open");
-      windowElement.classList.remove("is-minimized");
-      bringToFront(windowElement);
+      openWindow(name);
     }
   });
   taskButtons.appendChild(button);
@@ -58,29 +77,58 @@ function ensureTaskButton(name) {
 }
 
 function openWindow(name) {
+  desktopMenu.hidden = true;
   const windowElement = getWindow(name);
   if (!windowElement) return;
 
+  windowElement.getAnimations().forEach(animation => animation.cancel());
   windowElement.classList.add("is-open");
   windowElement.classList.remove("is-minimized");
+  windowElement.inert = false;
   ensureTaskButton(name);
   bringToFront(windowElement);
   closeStartMenu();
+  windowElement.focus({ preventScroll: true });
 }
 
 function closeWindow(windowElement) {
   const name = windowElement.dataset.window;
+  windowElement.getAnimations().forEach(animation => animation.cancel());
   windowElement.classList.remove("is-open", "is-minimized", "is-maximized");
+  windowElement.querySelector('[data-action="maximize"]').setAttribute("aria-label", "Maximizar");
   taskButtons.querySelector(`[data-task="${name}"]`)?.remove();
+  updateStack(windowElement, false);
+  (windowStack.at(-1) || startButton).focus({ preventScroll: true });
 }
 
 function minimizeWindow(windowElement) {
-  windowElement.classList.add("is-minimized");
-  taskButtons.querySelector(`[data-task="${windowElement.dataset.window}"]`)?.classList.remove("is-active");
+  const button = taskButtons.querySelector(`[data-task="${windowElement.dataset.window}"]`);
+  updateStack(windowElement, false);
+  windowElement.inert = true;
+  if (windowStack.length === 0 || document.activeElement === document.body) {
+    button.focus({ preventScroll: true });
+  }
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    windowElement.classList.add("is-minimized");
+    return;
+  }
+
+  const from = windowElement.getBoundingClientRect();
+  const to = button.getBoundingClientRect();
+  const x = to.left + (to.width - from.width) / 2 - from.left;
+  const y = to.top + (to.height - from.height) / 2 - from.top;
+  const motion = windowElement.animate([
+    { transform: "none", opacity: 1 },
+    { transform: `translate(${x}px, ${y}px) scale(.12)`, opacity: 0 }
+  ], { duration: 190, easing: "ease-in" });
+  motion.onfinish = () => {
+    if (windowElement.inert) windowElement.classList.add("is-minimized");
+  };
 }
 
 function maximizeWindow(windowElement) {
-  windowElement.classList.toggle("is-maximized");
+  const maximized = windowElement.classList.toggle("is-maximized");
+  windowElement.querySelector('[data-action="maximize"]').setAttribute("aria-label", maximized ? "Restaurar" : "Maximizar");
   bringToFront(windowElement);
 }
 
@@ -91,9 +139,11 @@ function closeStartMenu() {
 }
 
 function toggleStartMenu() {
+  desktopMenu.hidden = true;
   const isOpen = startMenu.classList.toggle("is-open");
   startButton.classList.toggle("is-active", isOpen);
   startButton.setAttribute("aria-expanded", String(isOpen));
+  if (isOpen) startMenu.querySelector("button").focus();
 }
 
 function makeDraggable(windowElement) {
@@ -109,7 +159,6 @@ function makeDraggable(windowElement) {
     offsetX = event.clientX - windowElement.offsetLeft;
     offsetY = event.clientY - windowElement.offsetTop;
     titlebar.setPointerCapture(event.pointerId);
-    bringToFront(windowElement);
   });
 
   titlebar.addEventListener("pointermove", (event) => {
@@ -132,7 +181,10 @@ function makeDraggable(windowElement) {
     }
   });
 
-  titlebar.addEventListener("dblclick", () => maximizeWindow(windowElement));
+  titlebar.addEventListener("lostpointercapture", () => { dragging = false; });
+  titlebar.addEventListener("dblclick", (event) => {
+    if (!event.target.closest("button")) maximizeWindow(windowElement);
+  });
 }
 
 document.querySelectorAll("[data-open]").forEach((trigger) => {
@@ -140,9 +192,11 @@ document.querySelectorAll("[data-open]").forEach((trigger) => {
 });
 
 windows.forEach((windowElement) => {
+  windowElement.tabIndex = -1;
   makeDraggable(windowElement);
 
   windowElement.addEventListener("pointerdown", () => bringToFront(windowElement));
+  windowElement.addEventListener("focusin", () => bringToFront(windowElement));
   windowElement.querySelector('[data-action="close"]').addEventListener("click", () => closeWindow(windowElement));
   windowElement.querySelector('[data-action="minimize"]').addEventListener("click", () => minimizeWindow(windowElement));
   windowElement.querySelector('[data-action="maximize"]').addEventListener("click", () => maximizeWindow(windowElement));
@@ -154,12 +208,38 @@ startButton.addEventListener("click", (event) => {
 });
 
 document.addEventListener("pointerdown", (event) => {
+  if (!desktopMenu.contains(event.target)) desktopMenu.hidden = true;
   if (!startMenu.contains(event.target) && !startButton.contains(event.target)) {
     closeStartMenu();
   }
 });
 
+desktop.addEventListener("contextmenu", (event) => {
+  if (!event.target.matches(".desktop, .desktop-icons, .desktop-brand, .desktop-brand *")) return;
+  event.preventDefault();
+  closeStartMenu();
+  desktopMenu.hidden = false;
+  const maxX = innerWidth - desktopMenu.offsetWidth - 6;
+  const maxY = document.querySelector(".taskbar").offsetTop - desktopMenu.offsetHeight - 4;
+  desktopMenu.style.left = Math.max(6, Math.min(event.clientX, maxX)) + "px";
+  desktopMenu.style.top = Math.max(6, Math.min(event.clientY, maxY)) + "px";
+  desktopMenu.querySelector("button").focus();
+});
+
+desktopMenu.addEventListener("focusout", event => {
+  if (!desktopMenu.contains(event.relatedTarget)) desktopMenu.hidden = true;
+});
+
+document.querySelector("#show-desktop").addEventListener("click", () => {
+  desktopMenu.hidden = true;
+  [...windowStack].forEach(minimizeWindow);
+});
+
+document.querySelector("#refresh-desktop").addEventListener("click", () => location.reload());
+
 function openLightbox(photo) {
+  lightboxTrigger = photo;
+  desktop.inert = true;
   const image = photo.querySelector("img");
   lightboxImage.src = image.src;
   lightboxImage.alt = image.alt;
@@ -170,9 +250,11 @@ function openLightbox(photo) {
 }
 
 function closeLightbox() {
+  desktop.inert = false;
+  lightboxTrigger?.focus({ preventScroll: true });
   imageLightbox.classList.remove("is-open");
   imageLightbox.setAttribute("aria-hidden", "true");
-  lightboxImage.src = "";
+  lightboxImage.removeAttribute("src");
 }
 
 document.querySelectorAll(".timeline-photo").forEach((photo) => {
@@ -191,6 +273,15 @@ imageLightbox.addEventListener("click", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
+  if (event.key === "Tab" && imageLightbox.classList.contains("is-open")) {
+    event.preventDefault();
+    lightboxClose.focus();
+  }
+  if (event.key === "Escape") desktopMenu.hidden = true;
+  if (event.key === "Escape" && startMenu.classList.contains("is-open")) {
+    closeStartMenu();
+    startButton.focus();
+  }
   if (event.key === "Escape" && imageLightbox.classList.contains("is-open")) {
     closeLightbox();
   }
@@ -215,14 +306,64 @@ function updateAge() {
   document.querySelector("#current-age").textContent = age;
 }
 
+function updateResolution() {
+  desktopMenu.hidden = true;
+  for (const item of windows) {
+    item.style.removeProperty("left");
+    item.style.removeProperty("top");
+  }
+  document.querySelector("#screen-size").textContent = `${innerWidth} × ${innerHeight} px`;
+}
+
+function setupProjectExplorer() {
+  const explorer = getWindow("projects");
+  const content = explorer.querySelector(".projects-content");
+  const views = explorer.querySelectorAll(".project-views button");
+  views.forEach(button => button.addEventListener("click", () => {
+    if (content.dataset.view === button.dataset.view) return;
+    content.dataset.view = button.dataset.view;
+    views.forEach(view => view.setAttribute("aria-pressed", String(view === button)));
+    content.scrollTop = 0;
+  }));
+}
+
+window.addEventListener("resize", updateResolution);
+updateResolution();
+setupProjectExplorer();
 ensureTaskButton("welcome");
 bringToFront(getWindow("welcome"));
 updateClock();
 updateAge();
 setInterval(updateClock, 1000);
 
-window.addEventListener("load", () => {
-  window.setTimeout(() => {
-    document.querySelector("#boot-screen").classList.add("is-hidden");
-  }, 1450);
-});
+function setupBoot() {
+  const screen = document.querySelector("#boot-screen");
+  const listeners = new AbortController();
+  const options = { signal: listeners.signal };
+  const fallback = setTimeout(finish, 1400);
+
+  function finish() {
+    clearTimeout(fallback);
+    listeners.abort();
+    screen.classList.add("is-hidden");
+  }
+
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();
+  screen.addEventListener("animationend", finish, options);
+  screen.addEventListener("click", finish, options);
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Tab") event.preventDefault();
+    finish();
+  }, options);
+}
+
+function openLinkedWindow() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target?.matches(".window[data-window]")) return false;
+  openWindow(target.dataset.window);
+  return true;
+}
+
+window.addEventListener("hashchange", openLinkedWindow);
+if (openLinkedWindow()) document.querySelector("#boot-screen").classList.add("is-hidden");
+else setupBoot();

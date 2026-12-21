@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  width: min(960px, 92%);
+  padding: 24px 0 48px;
+  background: #101d50 url("../assets/ondas.svg") center / cover fixed;
+  color: #151823;
+  font: 16px/1.6 system-ui, sans-serif;
+}
+a { color: #2149bd; font-weight: 600; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+header, header a { display: flex; gap: 10px; align-items: center; }
+header { justify-content: space-between; margin-bottom: 18px; }
+header a { color: white; font-size: 14px; text-decoration: none; }
+main { background: #fffdf7; border: 3px outset #deded6; box-shadow: 0 15px 40px #050c2c55; }
+.titlebar {
+  background: linear-gradient(100deg, #122667, #305ad0);
+  color: white;
+  padding: 7px 12px;
+  font: 600 13px monospace;
+}
+.intro, .work, .contact { padding: clamp(20px, 5vw, 56px); }
+.intro, .examples { display: grid; gap: clamp(20px, 4vw, 46px); }
+.intro { grid-template-columns: 1fr 30%; align-items: center; }
+.intro img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px inset #e6e6df;
+  box-shadow: 7px 7px #d7dff9;
+}
+h1,h2,h3 { line-height: 1.08; letter-spacing: -.045em; margin: 0; }
+h1 { font-size: clamp(32px, 5.1vw, 56px); }
+h1 span { color: #3157d5; }
+h2 { font-size: clamp(26px, 3.5vw, 34px); }
+h3 { font-size: 23px; }
+p { color: #414c62; max-width: 68ch; }
+.button {
+  display: inline-block;
+  color: white;
+  background: #3157d5;
+  padding: 12px 16px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+  border: 2px outset #6b88e6;
+}
+.button:focus-visible { outline-color: #122667; }
+.work { border-block: 1px solid #ccd4e3; background: #f2f5fd; }
+.examples { grid-template-columns: 1fr 1fr; margin: 28px 0 36px; }
+.examples img { width: 100%; aspect-ratio: 2; object-fit: cover; margin-bottom: 14px; }
+.contact a { display: inline-block; margin-right: 16px; }
+@media (max-width: 680px) {
+  .intro, .examples { grid-template-columns: minmax(0, 1fr); }
+  .intro img { width: 100px; grid-row: 1; }
+  header a { font-size: 12px; }
+  body { font-size: 15px; }
+}

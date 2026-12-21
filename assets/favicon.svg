@@ -1,5 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#3157d5"/>
-  <rect x="5" y="5" width="54" height="54" fill="none" stroke="#6ee7ff" stroke-width="4"/>
-  <text x="32" y="39" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">WR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="88" fill="#244cca"/>
+  <path transform="translate(31 143)" fill="white" d="M0 0H67L112 120 173 2 223 113 277 0H375C420 0 450 31 450 77C450 115 424 146 386 151L434 226H360L295 120 302 105H366C380 105 390 96 390 82C390 68 380 59 366 59H313L234 226H206L169 141 129 226H81Z"/>
 </svg>

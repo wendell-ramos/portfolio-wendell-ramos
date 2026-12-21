@@ -3,64 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio interativo de Wendell Ramos, desenvolvedor de sistemas, com projetos web, automações, eventos e currículo em uma experiência inspirada em desktop retrô.">
+  <meta name="description" content="Wendell Ramos, desenvolvedor de software em Presidente Prudente, SP. Conheça meus sites personalizados, sistemas web e automações e fale comigo sobre seu projeto.">
   <meta name="author" content="Wendell Ramos">
   <meta name="theme-color" content="#162564">
-  <meta property="og:title" content="Wendell Ramos | Portfólio">
-  <meta property="og:description" content="Projetos em React, Cloudflare, .NET, automações e experiências digitais apresentados em um desktop retrô interativo.">
-  <meta property="og:image" content="https://wendellramos.com.br/assets/preview.png">
-  <meta property="og:image:alt" content="Preview do portfólio interativo de Wendell Ramos em estilo desktop retrô">
+  <meta name="robots" content="max-image-preview:large">
+  <title>Wendell Ramos | Desenvolvedor de sites em Presidente Prudente</title>
+  <link rel="canonical" href="https://wendellramos.com.br/">
+  <link rel="icon" href="assets/favicon.svg?v=wr1" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:site_name" content="Wendell Ramos">
+  <meta property="og:title" content="Wendell Ramos | Sites e sistemas em Presidente Prudente">
+  <meta property="og:description" content="Conheça meus projetos de sites, sistemas web e automações em um portfólio inspirado nos desktops clássicos.">
+  <meta property="og:image" content="https://wendellramos.com.br/assets/wr-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wendell Ramos, desenvolvimento de sites e sistemas em Presidente Prudente, SP">
   <meta property="og:url" content="https://wendellramos.com.br/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Wendell Ramos | Portfólio">
-  <meta name="twitter:description" content="Projetos, habilidades, eventos e currículo em uma experiência interativa inspirada em desktop retrô.">
-  <meta name="twitter:image" content="https://wendellramos.com.br/assets/preview.png">
-  <title>Wendell Ramos | Portfólio</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://wendellramos.com.br/">
+  <meta name="twitter:title" content="Wendell Ramos | Sites e sistemas em Presidente Prudente">
+  <meta name="twitter:description" content="Explore meu portfólio de sites, sistemas web e automações.">
+  <meta name="twitter:image" content="https://wendellramos.com.br/assets/wr-social.png">
+  <meta name="twitter:image:alt" content="Wendell Ramos, desenvolvimento de sites e sistemas em Presidente Prudente, SP">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://wendellramos.com.br/#website",
+        "name": "Wendell Ramos",
+        "url": "https://wendellramos.com.br/",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://wendellramos.com.br/#perfil",
+        "url": "https://wendellramos.com.br/",
+        "name": "Portfólio de Wendell Ramos",
+        "isPartOf": {
+          "@id": "https://wendellramos.com.br/#website"
+        },
+        "mainEntity": {
+          "@id": "https://wendellramos.com.br/#wendell"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wendellramos.com.br/#wendell",
+        "name": "Wendell Ramos",
+        "jobTitle": "Desenvolvedor de Software",
+        "url": "https://wendellramos.com.br/",
+        "image": "https://wendellramos.com.br/assets/wendell-perfil.png",
+        "homeLocation": {
+          "@type": "City",
+          "name": "Presidente Prudente",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "São Paulo"
+          }
+        },
+        "knowsAbout": [
+          "Desenvolvimento de sites",
+          "Sistemas web",
+          "Automação de processos"
+        ],
+        "sameAs": [
+          "https://github.com/wendell-ramos",
+          "https://www.linkedin.com/in/wendellramos10/"
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1.4.1">
+  <link rel="stylesheet" href="styles.css?v=wr1">
+  <noscript><link rel="stylesheet" href="sem-js.css"></noscript>
 </head>
 <body>
   <div class="boot-screen" id="boot-screen" aria-hidden="true">
-    <div class="boot-logo">WR<span>PORTFÓLIO</span></div>
-    <p>Carregando portfólio de Wendell Ramos...</p>
+    <svg class="boot-logo" viewBox="0 0 450 226" fill="currentColor" focusable="false"><use href="#wr-mark"></use></svg>
+    <strong>Wendell Ramos</strong>
+    <p>PORTFÓLIO</p>
     <div class="boot-progress"><span></span></div>
+    <small>Toque ou pressione uma tecla para pular</small>
   </div>
 
   <main class="desktop" id="desktop">
     <div class="desktop-brand" aria-hidden="true">
-      <span>WR</span>
-      <p>WENDELL RAMOS<br>PORTFÓLIO</p>
+      <svg viewBox="0 0 450 226" fill="currentColor" focusable="false">
+        <path id="wr-mark" d="M0 0H67L112 120 173 2 223 113 277 0H375C420 0 450 31 450 77C450 115 424 146 386 151L434 226H360L295 120 302 105H366C380 105 390 96 390 82C390 68 380 59 366 59H313L234 226H206L169 141 129 226H81Z"/>
+      </svg>
+      <p>Wendell Ramos</p>
     </div>
 
     <section class="desktop-icons" aria-label="Atalhos da área de trabalho">
       <button class="desktop-icon" data-open="about" type="button">
-        <span class="icon-art computer-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#about"></use></svg>
         <span>Sobre mim</span>
       </button>
       <button class="desktop-icon" data-open="projects" type="button">
-        <span class="icon-art folder-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#projects"></use></svg>
         <span>Meus projetos</span>
       </button>
       <button class="desktop-icon" data-open="events" type="button">
-        <span class="icon-art calendar-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#events"></use></svg>
         <span>Eventos</span>
       </button>
       <button class="desktop-icon" data-open="skills" type="button">
-        <span class="icon-art disk-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#skills"></use></svg>
         <span>Habilidades</span>
       </button>
       <button class="desktop-icon" data-open="contact" type="button">
-        <span class="icon-art mail-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#contact"></use></svg>
         <span>Contato</span>
       </button>
       <button class="desktop-icon" data-open="readme" type="button">
-        <span class="icon-art text-icon" aria-hidden="true"></span>
+        <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#readme"></use></svg>
         <span>LEIA-ME.txt</span>
       </button>
     </section>
@@ -68,7 +131,7 @@
     <section class="window welcome-window is-open" data-window="welcome" aria-label="Janela de boas-vindas">
       <header class="window-titlebar">
         <div class="window-title">
-          <span class="mini-icon">WR</span>
+          <span class="mini-icon"><svg class="wr-symbol" viewBox="0 0 450 226" fill="currentColor" aria-hidden="true"><use href="#wr-mark"></use></svg></span>
           <span>Bem-vindo ao meu portfólio</span>
         </div>
         <div class="window-controls">
@@ -82,21 +145,25 @@
       </div>
       <div class="window-content welcome-content">
         <div class="welcome-copy">
-          <p class="eyebrow">Olá, mundo.</p>
-          <h1>Eu sou <strong>Wendell Ramos</strong>,<br>desenvolvedor de sistemas.</h1>
-          <p>Crio sistemas web, aplicações e automações para transformar processos em soluções eficientes e organizadas.</p>
+          <p class="eyebrow">Olá, mundo!</p>
+          <h1>Wendell <strong>Ramos</strong></h1>
+          <p class="welcome-role">Desenvolvedor de Software</p>
+          <p class="welcome-intro">Transformo ideias em <a href="sites-em-presidente-prudente/">sites personalizados</a>, sistemas e automações em Presidente Prudente, SP.</p>
           <div class="welcome-actions">
             <button class="retro-button primary" data-open="projects" type="button">Explorar projetos</button>
             <button class="retro-button" data-open="about" type="button">Sobre mim</button>
             <button class="retro-button" data-open="contact" type="button">Falar comigo</button>
           </div>
         </div>
-        <div class="terminal-card" aria-label="Terminal com apresentação">
-          <div class="terminal-top"><span></span><span></span><span></span></div>
+        <div class="terminal-card">
+          <div class="terminal-top" aria-hidden="true"><span></span><span></span><span></span>perfil.sh</div>
           <div class="terminal-body">
-            <p><span class="terminal-user">wendell-ramos@portfolio</span>:<span class="terminal-path">~</span>$ whoami</p>
-            <p class="terminal-answer">Estudante de Sistemas de Informação e desenvolvedor focado em sistemas, web e automação.</p>
-            <p><span class="terminal-user">wendell-ramos@portfolio</span>:<span class="terminal-path">~</span>$ <span class="cursor"></span></p>
+            <p class="terminal-prompt"><span class="terminal-user">wendell@portfolio</span>:~$&nbsp;<span class="terminal-command">whoami</span></p>
+            <div class="terminal-answer">
+              <p>Wendell Ramos<br>Estudante de Sistemas de Informação<br>Toledo Prudente</p>
+              <p class="terminal-location">Presidente Prudente, SP</p>
+              <p class="terminal-prompt" aria-hidden="true"><span class="terminal-user">wendell@portfolio</span>:~$&nbsp;<span class="cursor"></span></p>
+            </div>
           </div>
         </div>
       </div>
@@ -105,7 +172,7 @@
 
     <section class="window content-window" data-window="about" aria-label="Sobre mim">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">i</span><span>Sobre mim</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#about"></use></svg><span>Sobre mim</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
@@ -115,12 +182,11 @@
       <div class="window-content about-content">
         <aside class="profile-panel">
           <div class="pixel-avatar">
-            <img src="assets/wendell-perfil.png" alt="Foto de Wendell Ramos">
+            <img loading="lazy" decoding="async" src="assets/wendell-perfil.png" alt="Foto de Wendell Ramos">
           </div>
           <div>
             <strong>Wendell Ramos</strong>
-            <small>Desenvolvedor de Sistemas</small>
-            <small>Sistemas de Informação | Toledo Prudente</small>
+            <small>Desenvolvedor de Software</small>
           </div>
           <div class="resume-actions">
             <a class="retro-button primary" href="assets/curriculo-wendell-ramos.pdf?v=20261130" target="_blank" rel="noreferrer">Ver currículo</a>
@@ -128,10 +194,10 @@
           </div>
         </aside>
         <article>
-          <p class="eyebrow">C:\USERS\WENDELL\SOBRE</p>
-          <h2>Transformo ideias em soluções digitais.</h2>
-          <p>Sou desenvolvedor de software e estudante de Sistemas de Informação na Toledo Prudente. Tenho experiência no desenvolvimento de aplicações web, sistemas personalizados e automação de processos.</p>
-          <p>Gosto de entender problemas, explorar novas tecnologias e construir soluções que unam funcionalidade, desempenho e uma boa experiência para o usuário.</p>
+          <p class="eyebrow">PERFIL PROFISSIONAL</p>
+          <h2>Sobre mim</h2>
+          <p>Sou desenvolvedor de software em Presidente Prudente, SP, e estudo Sistemas de Informação na Toledo Prudente. Crio sites, sistemas web e automações.</p>
+          <p>Gosto de entender como as pessoas trabalham antes de escrever código. No Divina Salsa, por exemplo, desenvolvi um painel para a equipe do restaurante atualizar o conteúdo do site.</p>
           <div class="info-grid">
             <div><span>Localização</span><strong>Presidente Prudente - SP</strong></div>
             <div><span>Idade</span><strong><span id="current-age">21</span> anos</strong></div>
@@ -140,54 +206,67 @@
           </div>
           <div class="experience-note">
             <span>EXPERIÊNCIA PROFISSIONAL</span>
-            <strong>Estagiário - Magalhães e Grangeiro LTDA</strong>
-            <div class="experience-period">Período: <time datetime="2025-05-27">27/05/2025</time> - <time datetime="2026-03-18">18/03/2026</time></div>
-            <p>Automação de sistemas, cálculos e processos, aplicando programação, Excel e conhecimentos acadêmicos às rotinas da empresa.</p>
+            <strong>Estágio na Magalhães e Grangeiro LTDA</strong>
+            <div class="experience-period"><time datetime="2025-05-27">27/05/2025</time> a <time datetime="2026-03-18">18/03/2026</time></div>
+            <p>Automatizei cálculos e rotinas da empresa com programação e Excel.</p>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="window content-window projects-window" data-window="projects" aria-label="Meus projetos">
+    <section class="window content-window projects-window" id="projetos" data-window="projects" aria-label="Meus projetos">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">▰</span><span>Explorador de projetos</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#projects"></use></svg><span>Explorador de projetos</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
           <button data-action="close" aria-label="Fechar">×</button>
         </div>
       </header>
-      <div class="address-bar"><span>Endereço</span><div>Wendell Ramos \ Portfólio \ Projetos</div></div>
-      <div class="window-content projects-content">
+      <div class="project-toolbar">
+        <span class="project-path"><span>Portfólio \ </span><strong>Projetos</strong></span>
+        <div class="project-views" role="group" aria-label="Visualização dos projetos">
+          <button type="button" data-view="grid" aria-pressed="true" aria-label="Grade" title="Grade">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1zm8 0h6v6H9zm-8 8h6v6H1zm8 0h6v6H9z"/></svg>
+            <span>Grade</span>
+          </button>
+          <button type="button" data-view="list" aria-pressed="false" aria-label="Lista" title="Lista">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 2h3v3H1zm5 0h9v3H6zM1 7h3v3H1zm5 0h9v3H6zM1 12h3v3H1zm5 0h9v3H6z"/></svg>
+            <span>Lista</span>
+          </button>
+        </div>
+      </div>
+      <h2 class="visually-hidden">Projetos de sites e sistemas web</h2>
+      <div class="window-content projects-content" data-view="grid">
         <article class="project-card">
           <div class="project-preview preview-divina" aria-hidden="true">
             <img class="cover-divina-photo" src="assets/projeto-divina-salsa.webp" alt="" loading="lazy">
             <div class="cover-divina-brand">
               <img src="assets/logo-divina-salsa.png" alt="" loading="lazy">
             </div>
-            <span class="cover-client-badge">PROJETO REAL</span>
             <span class="cover-number">01</span>
           </div>
           <div class="project-info">
             <span class="project-type">SITE INSTITUCIONAL</span>
             <h3>Divina Salsa</h3>
-            <p>Site desenvolvido para restaurante em Palhoça/SC, com identidade visual personalizada, experiência responsiva, cardápio e canais de reservas. Inclui painel para gestão de conteúdo, APIs e domínio próprio na Cloudflare.</p>
+            <span class="project-badge client">Projeto real</span>
+            <p>Site para um restaurante em Palhoça/SC, com cardápio, canais de reserva e painel para a equipe atualizar o conteúdo.</p>
             <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Cloudflare</span><span>D1</span><span>R2</span></div>
-            <a href="https://divinasalsa.com.br/" target="_blank" rel="noreferrer" aria-label="Abrir site do Divina Salsa Restaurante">Visitar projeto ↗</a>
+            <a href="https://divinasalsa.com.br/" target="_blank" rel="noreferrer" aria-label="Visitar projeto Divina Salsa">Visitar projeto ↗</a>
           </div>
         </article>
         <article class="project-card">
           <div class="project-preview preview-four" aria-hidden="true">
-            <img class="cover-edvaldo-shot" src="assets/projeto-edvaldo-films.png" alt="">
-            <span class="cover-client-badge">PROJETO REAL</span>
+            <img loading="lazy" decoding="async" class="cover-edvaldo-shot" src="assets/projeto-edvaldo-films.png" alt="">
             <span class="cover-number">02</span>
           </div>
           <div class="project-info">
             <span class="project-type">PORTFÓLIO AUDIOVISUAL</span>
             <h3>Edvaldo Films</h3>
-            <p>Portfólio desenvolvido para um filmmaker de João Pessoa/PB, com experiência responsiva orientada a vídeo, cases detalhados, filtros por categoria e domínio próprio.</p>
+            <span class="project-badge client">Projeto real</span>
+            <p>Portfólio para um filmmaker de João Pessoa/PB, com galeria de vídeos, filtros por categoria e detalhes de cada produção.</p>
             <div class="tags"><span>React</span><span>JavaScript</span><span>Vite</span><span>Cloudflare</span></div>
-            <a href="https://edvaldofilms.com.br/" target="_blank" rel="noreferrer" aria-label="Abrir portfólio da Edvaldo Films">Visitar projeto ↗</a>
+            <a href="https://edvaldofilms.com.br/" target="_blank" rel="noreferrer" aria-label="Visitar projeto Edvaldo Films">Visitar projeto ↗</a>
           </div>
         </article>
         <article class="project-card">
@@ -205,15 +284,15 @@
               </div>
               <div class="portfy-action">Abrir site gerado</div>
             </div>
-            <span class="cover-dev-badge">EM DESENVOLVIMENTO</span>
             <span class="cover-number">03</span>
           </div>
           <div class="project-info">
             <span class="project-type">BUILDER WEB</span>
             <h3>Portfy</h3>
-            <p>Gerador de portfólios em desenvolvimento, com fluxo guiado em seis etapas, quatro templates para desenvolvedores, personalização visual, seções reordenáveis e salvamento automático do rascunho no navegador.</p>
+            <span class="project-badge development">Em desenvolvimento</span>
+            <p>Gerador de portfólios em seis etapas, com quatro modelos personalizáveis e salvamento automático no navegador.</p>
             <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>IndexedDB</span></div>
-            <a href="https://wendell-ramos.github.io/GeradorPortfolios/" target="_blank" rel="noreferrer" aria-label="Abrir Portfy no GitHub Pages">Abrir protótipo ↗</a>
+            <a href="https://wendell-ramos.github.io/GeradorPortfolios/" target="_blank" rel="noreferrer" aria-label="Visitar projeto Portfy">Visitar projeto ↗</a>
           </div>
         </article>
         <article class="project-card">
@@ -226,15 +305,15 @@
                 <i></i><i></i><i></i><i></i>
               </div>
             </div>
-            <span class="cover-live-badge">PUBLICADO</span>
             <span class="cover-number">04</span>
           </div>
           <div class="project-info">
             <span class="project-type">SISTEMA WEB</span>
             <h3>FinControl</h3>
-            <p>Controle financeiro pessoal com dashboard, receitas, despesas, metas e categorias. O projeto foi migrado para uma arquitetura Cloudflare, com frontend no Pages, backend em Pages Functions, API em /api e banco Cloudflare D1.</p>
+            <span class="project-badge live">Publicado</span>
+            <p>Painel financeiro para acompanhar receitas, despesas e metas por categoria, com API em Pages Functions e banco D1.</p>
             <div class="tags"><span>Cloudflare Pages</span><span>Pages Functions</span><span>D1</span><span>SQL</span></div>
-            <a href="https://fincontrol-2os.pages.dev/" target="_blank" rel="noreferrer" aria-label="Abrir FinControl">Abrir na Cloudflare ↗</a>
+            <a href="https://fincontrol-2os.pages.dev/" target="_blank" rel="noreferrer" aria-label="Visitar projeto FinControl">Visitar projeto ↗</a>
           </div>
         </article>
         <article class="project-card">
@@ -246,24 +325,24 @@
               <div class="cover-field"></div>
               <div class="cover-button">Entrar</div>
             </div>
-            <span class="cover-review-badge">EM REVISÃO</span>
             <span class="cover-number">05</span>
           </div>
           <div class="project-info">
             <span class="project-type">SISTEMA WEB</span>
             <h3>Perícia Contábil</h3>
-            <p>Gestão de atividades de perícia contábil com autenticação, permissões, tarefas e fluxo de análise. A hospedagem está sendo reorganizada após o encerramento da assinatura da Azure.</p>
+            <span class="project-badge review">Em revisão</span>
+            <p>Sistema para organizar tarefas e acompanhar análises de perícia contábil, com autenticação e permissões de acesso.</p>
             <div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Entity Framework</span><span>PostgreSQL</span></div>
             <span class="project-status">Hospedagem em revisão</span>
           </div>
         </article>
       </div>
-      <footer class="window-status">5 projetos encontrados</footer>
+      <footer class="window-status" role="status">5 projetos encontrados</footer>
     </section>
 
     <section class="window content-window" data-window="skills" aria-label="Habilidades">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">◆</span><span>Propriedades do sistema</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#skills"></use></svg><span>Habilidades</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
@@ -272,7 +351,7 @@
       </header>
       <div class="window-content skills-content">
         <p class="eyebrow">COMPETÊNCIAS INSTALADAS</p>
-        <h2>Minha caixa de ferramentas</h2>
+        <h2>Habilidades</h2>
         <div class="skill-groups">
           <div class="skill-group">
             <h3>Front-end</h3>
@@ -302,9 +381,9 @@
       </div>
     </section>
 
-    <section class="window content-window contact-window" data-window="contact" aria-label="Contato">
+    <section class="window content-window contact-window" id="contato" data-window="contact" aria-label="Contato">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">@</span><span>Nova mensagem</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#contact"></use></svg><span>Nova mensagem</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
@@ -314,11 +393,11 @@
       <div class="window-content contact-content">
         <div>
           <p class="eyebrow">CONEXÃO ABERTA</p>
-          <h2>Vamos criar alguma coisa juntos?</h2>
-          <p>Estou aberto a oportunidades, projetos e boas conversas sobre tecnologia.</p>
+          <h2>Vamos conversar?</h2>
+          <p>Tem um projeto em mente? Me conte o que você precisa por e-mail ou WhatsApp.</p>
         </div>
         <div class="contact-links">
-          <a href="mailto:wendellnascimentoramos@gmail.com">
+          <a href="mailto:wendellnascimentoramos@gmail.com" title="Enviar e-mail para Wendell Ramos">
             <span class="contact-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM4 6l8 7 8-7"/></svg>
             </span>
@@ -348,7 +427,7 @@
 
     <section class="window events-window" data-window="events" aria-label="Linha do tempo de eventos">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">EV</span><span>Linha do tempo - Eventos</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#events"></use></svg><span>Linha do tempo - Eventos</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
@@ -364,7 +443,7 @@
         </header>
 
         <div class="timeline">
-          <article class="timeline-item">
+          <article class="timeline-item timeline-item-unimed">
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-date">
               <time datetime="2026-10-16">16 OUT 2026</time>
@@ -372,7 +451,7 @@
             </div>
             <div class="timeline-card">
               <figure class="timeline-photo" tabindex="0" role="button" aria-label="Ampliar foto da visita técnica à Unimed Prudente">
-                <img src="assets/evento-visita-unimed-2026.jpg" alt="Apresentação durante visita técnica à Unimed Presidente Prudente">
+                <img loading="lazy" decoding="async" src="assets/evento-visita-unimed-2026.jpg" alt="Apresentação durante visita técnica à Unimed Presidente Prudente">
               </figure>
               <div class="timeline-copy">
                 <span class="event-type">VISITA TÉCNICA</span>
@@ -394,7 +473,7 @@
             </div>
             <div class="timeline-card">
               <figure class="timeline-photo" tabindex="0" role="button" aria-label="Ampliar foto do Hackathon">
-                <img src="assets/evento-hackathon-fatec-2026.jpeg" alt="Wendell Ramos e sua equipe no 1º Hackathon da Empresa Júnior Fatec Presidente Prudente">
+                <img loading="lazy" decoding="async" src="assets/evento-hackathon-fatec-2026.jpeg" alt="Wendell Ramos e sua equipe no 1º Hackathon da Empresa Júnior Fatec Presidente Prudente">
               </figure>
               <div class="timeline-copy">
                 <span class="event-type">HACKATHON</span>
@@ -417,7 +496,7 @@
             </div>
             <div class="timeline-card">
               <figure class="timeline-photo" tabindex="0" role="button" aria-label="Ampliar foto do GDG Lightning Talks">
-                <img src="assets/evento-gdg-lightning-talks-2026.jpeg" alt="Palestra do 1º GDG Lightning Talks no campus da Unoeste">
+                <img loading="lazy" decoding="async" src="assets/evento-gdg-lightning-talks-2026.jpeg" alt="Palestra do 1º GDG Lightning Talks no campus da Unoeste">
               </figure>
               <div class="timeline-copy">
                 <span class="event-type">PALESTRAS</span>
@@ -440,7 +519,7 @@
             </div>
             <div class="timeline-card">
               <figure class="timeline-photo" tabindex="0" role="button" aria-label="Ampliar foto do workshop AI First">
-                <img src="assets/evento-ai-first-toledo-2026.jpeg" alt="Palestra sobre a abordagem AI First na Jornada Acadêmica de Tecnologia da Toledo Prudente">
+                <img loading="lazy" decoding="async" src="assets/evento-ai-first-toledo-2026.jpeg" alt="Palestra sobre a abordagem AI First na Jornada Acadêmica de Tecnologia da Toledo Prudente">
               </figure>
               <div class="timeline-copy">
                 <span class="event-type">WORKSHOP</span>
@@ -463,7 +542,7 @@
             </div>
             <div class="timeline-card">
               <figure class="timeline-photo" tabindex="0" role="button" aria-label="Ampliar foto da visita técnica à Cobmais">
-                <img src="assets/evento-visita-cobmais-2024.jpeg" alt="Ambiente de trabalho conhecido durante visita técnica à empresa Cobmais">
+                <img loading="lazy" decoding="async" src="assets/evento-visita-cobmais-2024.jpeg" alt="Ambiente de trabalho conhecido durante visita técnica à empresa Cobmais">
               </figure>
               <div class="timeline-copy">
                 <span class="event-type">VISITA TÉCNICA</span>
@@ -485,7 +564,7 @@
 
     <section class="window notepad-window" data-window="readme" aria-label="Leia-me">
       <header class="window-titlebar">
-        <div class="window-title"><span class="mini-icon">▤</span><span>LEIA-ME.txt - Bloco de notas</span></div>
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#readme"></use></svg><span>LEIA-ME.txt - Bloco de notas</span></div>
         <div class="window-controls">
           <button data-action="minimize" aria-label="Minimizar">_</button>
           <button data-action="maximize" aria-label="Maximizar">□</button>
@@ -493,37 +572,60 @@
         </div>
       </header>
       <div class="window-menu" aria-hidden="true"><span>Arquivo</span><span>Editar</span><span>Pesquisar</span><span>Ajuda</span></div>
-      <div class="notepad-text">
+      <div class="notepad-text" tabindex="0" role="region" aria-label="Conteúdo do Leia-me">
         <p>WR PORTFOLIO - WENDELL RAMOS</p>
         <p>============================</p>
-        <p>Bem-vindo ao meu portfólio interativo, inspirado em sistemas antigos.</p>
-        <p>Use os atalhos ou o menu Iniciar para explorar meus projetos, eventos e habilidades.</p>
-        <p>Novidades: visual sem a grade de fundo e uma nova apresentação em Sobre mim. Lá você também pode abrir ou baixar meu currículo em PDF.</p>
+        <p>Abra os atalhos ou use o menu Iniciar. Meu currículo está em Sobre mim.</p>
+        <p>Em Projetos, alterne entre Grade e Lista. Em Eventos, toque nas fotos para ampliá-las.</p>
         <p>Endereço oficial: <a href="https://wendellramos.com.br/" target="_blank" rel="noreferrer">wendellramos.com.br</a></p>
-        <p>Versão: 1.4.1<br>Última atualização: 21/12/2026</p>
+        <p>Versão: <span class="portfolio-version">2.0.0</span></p>
       </div>
     </section>
 
+    <section class="window settings-window" data-window="settings" aria-label="Propriedades do sistema">
+      <header class="window-titlebar">
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#settings"></use></svg><span>Propriedades do sistema</span></div>
+        <div class="window-controls">
+          <button data-action="minimize" aria-label="Minimizar">_</button>
+          <button data-action="maximize" aria-label="Maximizar">□</button>
+          <button data-action="close" aria-label="Fechar">×</button>
+        </div>
+      </header>
+      <div class="window-content settings-content">
+        <h2>WR Portfólio</h2>
+        <p>Wendell Ramos · 2.0.0</p>
+        <p>HTML, CSS e JavaScript · GitHub Pages</p>
+        <p>Resolução da janela: <span id="screen-size"></span></p>
+      </div>
+    </section>
+
+    <nav id="desktop-menu" aria-label="Opções da área de trabalho" hidden>
+      <button type="button" id="show-desktop">Mostrar área de trabalho</button>
+      <button type="button" id="refresh-desktop">Atualizar</button>
+      <div class="start-divider"></div>
+      <button type="button" data-open="settings">Propriedades do sistema</button>
+    </nav>
+
     <nav class="start-menu" id="start-menu" aria-label="Menu iniciar">
-      <div class="start-menu-side"><span>WR</span><strong>PORTFÓLIO</strong></div>
+      <div class="start-menu-side"><span><svg class="wr-symbol" viewBox="0 0 450 226" fill="currentColor" aria-hidden="true"><use href="#wr-mark"></use></svg></span><strong>PORTFÓLIO</strong></div>
       <div class="start-menu-items">
         <div class="start-profile">
-          <span>WR</span>
-          <div><strong>Wendell Ramos</strong><small>Desenvolvedor de Sistemas</small></div>
+          <span><svg class="wr-symbol" viewBox="0 0 450 226" fill="currentColor" aria-hidden="true"><use href="#wr-mark"></use></svg></span>
+          <div><strong>Wendell Ramos</strong><small>Desenvolvedor de Software</small></div>
         </div>
-        <button data-open="about" type="button"><span class="menu-icon menu-icon-info">i</span> Sobre mim</button>
-        <button data-open="projects" type="button"><span class="menu-icon menu-icon-folder"></span> Projetos</button>
-        <button data-open="events" type="button"><span class="menu-icon menu-icon-calendar">16</span> Eventos</button>
-        <button data-open="skills" type="button"><span class="menu-icon menu-icon-skill"></span> Habilidades</button>
-        <button data-open="contact" type="button"><span class="menu-icon menu-icon-mail">@</span> Contato</button>
+        <button data-open="about" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#about"></use></svg> Sobre mim</button>
+        <button data-open="projects" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#projects"></use></svg> Projetos</button>
+        <button data-open="events" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#events"></use></svg> Eventos</button>
+        <button data-open="skills" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#skills"></use></svg> Habilidades</button>
+        <button data-open="contact" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#contact"></use></svg> Contato</button>
         <div class="start-divider"></div>
-        <button data-open="readme" type="button"><span class="menu-icon menu-icon-help">?</span> Ajuda</button>
+        <button data-open="readme" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#readme"></use></svg> Ajuda</button>
       </div>
     </nav>
 
     <footer class="taskbar">
-      <button class="start-button" id="start-button" type="button" aria-expanded="false">
-        <span class="start-logo">WR</span><strong>iniciar</strong>
+      <button class="start-button" id="start-button" type="button" aria-label="Iniciar" aria-controls="start-menu" aria-expanded="false">
+        <span class="start-logo"><svg class="wr-symbol" viewBox="0 0 450 226" fill="currentColor" aria-hidden="true"><use href="#wr-mark"></use></svg></span><strong>iniciar</strong>
       </button>
       <div class="task-divider"></div>
       <div class="task-buttons" id="task-buttons"></div>
@@ -537,11 +639,11 @@
   <div class="image-lightbox" id="image-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualizador de foto do evento">
     <button class="lightbox-close" type="button" aria-label="Fechar foto ampliada">×</button>
     <figure>
-      <img src="" alt="">
+      <img alt="">
       <figcaption></figcaption>
     </figure>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=wr1"></script>
 </body>
 </html>
