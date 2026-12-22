@@ -2159,6 +2159,12 @@ h1 strong {
 }
 
 @media (max-width: 800px) {
+  .desktop {
+    --shortcuts-height: 134px;
+    --window-top: calc(var(--shortcuts-height) + 4px);
+    --window-space: calc(100% - var(--window-top) - 57px);
+  }
+
   .desktop-icons {
     position: absolute;
     top: 0;
@@ -2167,10 +2173,10 @@ h1 strong {
     left: 0;
     display: grid;
     width: 100%;
-    height: 122px;
-    padding: 8px 8px 6px;
+    height: var(--shortcuts-height);
+    padding: 6px 7px 4px;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(2, 53px);
+    grid-template-rows: repeat(2, minmax(0, 1fr));
     grid-auto-flow: row;
     gap: 4px;
     overflow: hidden;
@@ -2179,8 +2185,8 @@ h1 strong {
   .desktop-icon {
     width: auto;
     min-width: 0;
-    min-height: 53px;
-    padding: 3px 2px;
+    min-height: 0;
+    padding: 2px;
     font-size: 10px;
     gap: 2px;
     justify-content: flex-start;
@@ -2194,29 +2200,20 @@ h1 strong {
   }
 
   .desktop-icon .pixel-icon {
-    width: 34px;
-    height: 34px;
+    width: 40px;
+    height: 40px;
   }
 
-  .welcome-window,
-  .content-window,
-  .projects-window,
-  .contact-window,
-  .notepad-window {
-    top: 126px;
-    left: 6px;
-    width: calc(100% - 12px);
-    max-height: calc(100% - 183px);
+  .window:not(.is-maximized) {
+    top: var(--window-top);
+    left: 8px;
+    width: calc(100% - 16px);
+    max-height: var(--window-space);
     min-width: 0;
   }
 
   .events-window {
-    top: 126px;
-    left: 6px;
-    width: calc(100% - 12px);
-    height: calc(100% - 183px);
-    max-height: none;
-    min-width: 0;
+    height: var(--window-space);
   }
 
   .events-content {
@@ -2281,26 +2278,6 @@ h1 strong {
     grid-template-columns: 1fr;
   }
 
-  .desktop-icons {
-    height: 118px;
-    padding: 6px 7px 4px;
-    grid-template-rows: repeat(2, 53px);
-  }
-
-  .welcome-window,
-  .content-window,
-  .projects-window,
-  .contact-window,
-  .notepad-window {
-    top: 122px;
-    max-height: calc(100% - 178px);
-  }
-
-  .events-window {
-    top: 122px;
-    height: calc(100% - 178px);
-  }
-
   .timeline-card {
     grid-template-columns: 1fr;
   }
@@ -2354,8 +2331,18 @@ h1 strong {
   }
 
   .welcome-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 7px;
     margin-top: 15px;
+  }
+
+  .welcome-actions .primary { grid-column: 1 / -1; }
+
+  .welcome-actions .retro-button {
+    min-height: 38px;
+    padding: 7px 5px;
+    font-size: 13px;
   }
 
   .retro-button {
@@ -2470,14 +2457,11 @@ h1 strong {
   .task-button { min-width: 24px; padding-inline: 0; }
 
   .desktop-icons {
-    height: 120px;
-    grid-template-rows: repeat(2, 54px);
     padding-inline: 5px;
     gap: 2px;
   }
 
   .desktop-icon {
-    min-height: 54px;
     gap: 1px;
   }
 
@@ -2506,20 +2490,6 @@ h1 strong {
   .contact-content,
   .events-content {
     padding: 14px 12px;
-  }
-
-  .welcome-window,
-  .content-window,
-  .projects-window,
-  .contact-window,
-  .notepad-window {
-    top: 124px;
-    max-height: calc(100% - 178px);
-  }
-
-  .events-window {
-    top: 124px;
-    height: calc(100% - 178px);
   }
 
   .contact-links a {
@@ -2584,7 +2554,7 @@ h1 strong {
 
 }
 
-@media (min-width: 681px) and (max-width: 800px) and (min-height: 600px) {
+@media (min-width: 681px) and (max-width: 800px) and (min-height: 600px) and (max-height: 799px) {
   .welcome-content {
     grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   }
@@ -2596,44 +2566,30 @@ h1 strong {
   .terminal-card { font-size: 11px; }
 }
 
-@media (max-width: 800px) and (min-height: 491px) {
+@media (max-width: 800px) and (min-height: 551px) {
   .welcome-window:not(.is-maximized) {
     left: 14px;
     width: calc(100% - 28px);
-    height: calc(100% - 192px);
-  }
-}
-
-@media (max-width: 520px) and (min-height: 600px) {
-  .welcome-actions .retro-button {
-    min-height: 44px;
-    font-size: 14px;
+    height: calc(var(--window-space) - 12px);
   }
 }
 
 @media (max-width: 520px) and (min-height: 680px) and (max-height: 799px) {
   .welcome-intro { font-size: 15px; line-height: 1.5; }
   .welcome-copy .eyebrow { font-size: 13px; }
-  .welcome-actions {
-    display: grid;
-    grid-template-columns: 1fr;
-    margin-top: clamp(16px, 3dvh, 24px);
-    gap: 10px;
-  }
-  .welcome-actions .retro-button {
-    min-height: min(7dvh, 52px);
-  }
+  .welcome-actions { margin-top: 20px; }
 }
 
-@media (max-width: 380px) and (min-height: 680px) and (max-height: 710px) {
-  .welcome-actions { margin-top: 14px; gap: 7px; }
-  .welcome-actions .retro-button { min-height: 44px; }
-}
+@media (max-width: 800px) and (min-height: 800px) {
+  .welcome-content {
+    grid-template-columns: minmax(0, 560px);
+    place-content: safe center;
+    gap: clamp(18px, 3dvh, 34px);
+  }
 
-@media (max-width: 680px) and (min-height: 800px) {
   .terminal-card {
     display: block;
-    justify-self: start;
+    width: 100%;
     font-size: 12px;
   }
 
@@ -2643,8 +2599,20 @@ h1 strong {
   .terminal-body .terminal-location { margin: 4px 0 8px; }
 }
 
-@media (max-width: 680px) and (min-height: 800px) and (max-height: 830px) {
+@media (max-width: 800px) and (min-height: 800px) and (max-height: 830px) {
   .welcome-content { padding-block: 10px; gap: 14px; }
+}
+
+@media (max-width: 800px) and (min-height: 900px) {
+  .terminal-card { font-size: 13px; }
+  .terminal-body { padding: 18px; }
+  .terminal-answer { margin-top: 12px; }
+  .welcome-intro { font-size: 16px; }
+}
+
+@media (min-width: 801px) and (min-height: 491px) and (max-height: 550px) {
+  .welcome-content { padding-block: 10px; }
+  .welcome-actions { margin-top: 14px; }
 }
 
 @media (min-width: 521px) and (max-width: 800px) and (max-height: 650px) {
@@ -2655,20 +2623,20 @@ h1 strong {
   h1 { font-size: min(13cqi, 40px); }
 }
 
-@media (min-width: 540px) and (max-width: 800px) and (max-height: 490px) {
-  .desktop-icon > span:last-child { font-size: 8px; }
+@media (min-width: 540px) and (max-width: 800px) and (max-height: 550px) {
+  .desktop { --window-top: 8px; }
 
   .desktop-icons {
-    width: 136px;
-    height: auto;
+    width: 164px;
+    height: 202px;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(3, 58px);
+    grid-template-rows: repeat(3, 60px);
     grid-auto-flow: column;
   }
 
-  .welcome-window {
-    left: 136px;
-    width: calc(100% - 144px);
+  .window:not(.is-maximized) {
+    left: 164px;
+    width: calc(100% - 172px);
   }
 
   .welcome-content { padding-inline: 12px; }
@@ -2685,8 +2653,13 @@ h1 strong {
 }
 
 @media (max-height: 490px) and (min-width: 801px) {
-  .welcome-window {
-    left: max(19%, 200px);
+  .desktop-icons {
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+  }
+
+  .desktop .window:not(.is-maximized) {
+    left: max(19%, 208px);
+    max-width: calc(100% - 216px);
   }
 
   .welcome-content {
@@ -2697,12 +2670,7 @@ h1 strong {
   .terminal-card { display: none; }
 }
 
-@media (max-height: 490px) {
-  .welcome-window {
-    top: 8px;
-    max-height: calc(100% - 59px);
-  }
-
+@media (max-height: 490px), (max-width: 800px) and (max-height: 599px) {
   .welcome-content { padding-block: 6px; }
   .welcome-copy .eyebrow { display: none; }
   h1 { font-size: 30px; margin-bottom: 4px; }
@@ -2712,20 +2680,22 @@ h1 strong {
   .welcome-actions .retro-button { padding-block: 8px; }
 }
 
-@media (max-height: 450px) and (max-width: 800px) {
-  .window[data-window="events"] {
-    top: 8px;
-    height: calc(100% - 64px);
+@media (max-height: 550px) and (max-width: 539px) {
+  .desktop { --shortcuts-height: 68px; }
+  .desktop-icons {
+    grid-template-columns: 1fr 1.3fr .9fr 1.15fr .9fr 1.1fr;
+    grid-template-rows: 1fr;
+    column-gap: 1px;
   }
+  .desktop-icon { padding-inline: 0; }
+  .desktop-icon .pixel-icon { width: 32px; height: 32px; }
+  .desktop-icon > span:last-child { font-size: 8px; }
+}
 
-  .window[data-window="contact"],
-  .window[data-window="projects"],
-  .window[data-window="about"],
-  .window[data-window="readme"],
-  .window[data-window="skills"] {
-    top: 8px;
-    max-height: calc(100% - 64px);
-  }
+@media (max-width: 800px) and (max-height: 400px) {
+  .welcome-window .window-menu,
+  .welcome-window .window-status { display: none; }
+  .welcome-actions .retro-button { min-height: 32px; padding-block: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
