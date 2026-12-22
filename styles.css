@@ -2189,13 +2189,13 @@ h1 strong {
   .desktop-icon > span:last-child {
     display: block;
     margin-top: 0;
-    font-size: 8px;
+    font-size: 9px;
     line-height: 1.08;
   }
 
   .desktop-icon .pixel-icon {
-    width: 29px;
-    height: 29px;
+    width: 34px;
+    height: 34px;
   }
 
   .welcome-window,
@@ -2483,7 +2483,7 @@ h1 strong {
 
   .desktop-icon > span:last-child {
     margin-top: 0;
-    font-size: 7.5px;
+    font-size: 8.5px;
     line-height: 1.05;
   }
 
@@ -2596,6 +2596,14 @@ h1 strong {
   .terminal-card { font-size: 11px; }
 }
 
+@media (max-width: 800px) and (min-height: 491px) {
+  .welcome-window:not(.is-maximized) {
+    left: 14px;
+    width: calc(100% - 28px);
+    height: calc(100% - 192px);
+  }
+}
+
 @media (max-width: 520px) and (min-height: 600px) {
   .welcome-actions .retro-button {
     min-height: 44px;
@@ -2617,6 +2625,11 @@ h1 strong {
   }
 }
 
+@media (max-width: 380px) and (min-height: 680px) and (max-height: 710px) {
+  .welcome-actions { margin-top: 14px; gap: 7px; }
+  .welcome-actions .retro-button { min-height: 44px; }
+}
+
 @media (max-width: 680px) and (min-height: 800px) {
   .terminal-card {
     display: block;
@@ -2630,6 +2643,10 @@ h1 strong {
   .terminal-body .terminal-location { margin: 4px 0 8px; }
 }
 
+@media (max-width: 680px) and (min-height: 800px) and (max-height: 830px) {
+  .welcome-content { padding-block: 10px; gap: 14px; }
+}
+
 @media (min-width: 521px) and (max-width: 800px) and (max-height: 650px) {
   .welcome-content { padding-block: 12px; }
   .welcome-role { margin-bottom: 10px; }
@@ -2639,6 +2656,8 @@ h1 strong {
 }
 
 @media (min-width: 540px) and (max-width: 800px) and (max-height: 490px) {
+  .desktop-icon > span:last-child { font-size: 8px; }
+
   .desktop-icons {
     width: 136px;
     height: auto;
