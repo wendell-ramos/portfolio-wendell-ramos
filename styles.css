@@ -2238,7 +2238,7 @@ h1 strong {
   }
 
   .welcome-window {
-    height: auto;
+    height: 100%;
   }
 
   .terminal-card {
@@ -2594,6 +2594,27 @@ h1 strong {
 
 @media (min-width: 681px) and (max-width: 1080px) {
   .terminal-card { font-size: 11px; }
+}
+
+@media (max-width: 520px) and (min-height: 600px) {
+  .welcome-actions .retro-button {
+    min-height: 44px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 520px) and (min-height: 680px) and (max-height: 799px) {
+  .welcome-intro { font-size: 15px; line-height: 1.5; }
+  .welcome-copy .eyebrow { font-size: 13px; }
+  .welcome-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-top: clamp(16px, 3dvh, 24px);
+    gap: 10px;
+  }
+  .welcome-actions .retro-button {
+    min-height: min(7dvh, 52px);
+  }
 }
 
 @media (max-width: 680px) and (min-height: 800px) {
