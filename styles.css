@@ -279,6 +279,8 @@ button {
 .window.is-maximized {
   top: 8px !important;
   left: 8px !important;
+  min-width: 0;
+  max-height: none;
   width: calc(100% - 16px) !important;
   height: calc(100% - 58px) !important;
 }
@@ -1399,12 +1401,13 @@ h1 strong {
 }
 
 .skills-content {
+  container-type: inline-size;
   padding: 20px;
 }
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -1440,10 +1443,38 @@ h1 strong {
 
 .skill-list span {
   padding: 3px 5px;
-  font: 11px/1.35 "IBM Plex Mono", monospace;
+  font: 12px/1.35 "IBM Plex Mono", monospace;
   color: #23365a;
   background: #f6f7fa;
   border: 1px solid #dce1eb;
+}
+
+.skill-workflow {
+  grid-column: 1 / -1;
+}
+
+@container (min-width: 450px) {
+  .skill-workflow {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+  }
+
+  .skill-workflow h3 {
+    border-bottom: 0;
+    border-right: 1px solid #cad4eb;
+  }
+}
+
+@container (width < 450px) {
+  .skill-groups { grid-template-columns: 1fr; gap: 8px; }
+  .skill-group h3 { padding: 6px 9px; }
+  .skill-list { padding: 8px; }
+}
+
+@media (max-width: 800px) and (max-height: 799px), (max-height: 500px) {
+  .skills-content > .eyebrow,
+  .skills-content > h2 { display: none; }
+  .skills-content .skill-list { padding: 6px 8px; }
 }
 
 .contact-content {
@@ -2155,7 +2186,6 @@ h1 strong {
   }
 
   .skills-content { padding: 16px; }
-  .skill-list { padding: 8px; }
 }
 
 @media (max-width: 800px) {
@@ -2269,15 +2299,10 @@ h1 strong {
     margin: 0;
   }
 
-  .skill-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .task-button { max-width: 115px; }
 }
 
 @media (max-width: 520px) {
-  .skill-groups {
-    grid-template-columns: 1fr;
-  }
-
   .timeline-card {
     grid-template-columns: 1fr;
   }
@@ -2696,6 +2721,14 @@ h1 strong {
   .welcome-window .window-menu,
   .welcome-window .window-status { display: none; }
   .welcome-actions .retro-button { min-height: 32px; padding-block: 4px; }
+}
+
+@media (max-width: 800px) and (max-height: 700px), (max-height: 400px) {
+  .skills-content { padding: 8px 10px; }
+  .skill-groups { gap: 6px; }
+  .skill-group h3 { padding-block: 4px; }
+  .skills-content .skill-list { padding-block: 5px; }
+  .skill-list span { padding-block: 2px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
