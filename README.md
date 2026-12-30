@@ -21,7 +21,7 @@ O portfólio funciona como um desktop clássico: cada atalho abre uma janela, e 
 | Sobre mim | Apresentação, formação, experiência e currículo em PDF para abrir ou baixar. |
 | Meus projetos | Capas e descrições na grade ou uma lista compacta com tecnologias, status e links. |
 | Eventos | Linha do tempo do mais recente ao mais antigo, com fotos ampliáveis. |
-| Habilidades | Tecnologias organizadas em seis áreas. |
+| Habilidades | Competências organizadas em cinco áreas, de interfaces a testes. |
 | Contato | E-mail, WhatsApp, LinkedIn e GitHub. |
 | LEIA-ME.txt | Guia rápido de navegação. |
 
@@ -37,6 +37,18 @@ Clique com o botão direito no fundo para mostrar a área de trabalho, atualizar
 | [FinControl](https://fincontrol-2os.pages.dev/) | Controle financeiro com receitas, despesas, metas e categorias. | Cloudflare Pages, Pages Functions, D1 e SQL |
 | Perícia Contábil | Gestão de tarefas, permissões e análises. Hospedagem em revisão. | C#, ASP.NET MVC, Entity Framework e PostgreSQL |
 
+## Habilidades apresentadas
+
+As competências abaixo representam minha experiência em projetos pessoais, trabalhos acadêmicos e automação. Não são dependências deste site, que utiliza HTML, CSS e JavaScript.
+
+| Área | Competências |
+| --- | --- |
+| Sites e interfaces | React, Next.js, TypeScript, JavaScript, HTML e CSS |
+| Sistemas e APIs | C#, ASP.NET Core, PHP e APIs REST |
+| Programação e automação | Excel e VBA, Python e C |
+| Dados e persistência | SQL Server, MySQL, PostgreSQL e Entity Framework Core |
+| Versionamento e testes | Git, GitHub e testes automatizados |
+
 ## Eventos
 
 - **16/10/2026** · Visita técnica à Unimed Presidente Prudente
@@ -48,7 +60,7 @@ Clique com o botão direito no fundo para mostrar a área de trabalho, atualizar
 ## Interface e acessibilidade
 
 - A abertura pode ser pulada com um toque ou uma tecla. A preferência do sistema por movimento reduzido desativa a abertura e a digitação animada.
-- No celular, os atalhos ocupam duas linhas. A barra de tarefas prioriza os ícones quando falta espaço.
+- Os atalhos e as janelas se adaptam à largura, à altura e à orientação da tela. A barra de tarefas prioriza os ícones quando falta espaço.
 - As janelas podem ser arrastadas, minimizadas e maximizadas. Conteúdos longos têm rolagem interna.
 - Fotos de eventos abrem com clique, toque, Enter ou Espaço. Esc fecha a foto e devolve o foco à imagem original.
 - As imagens das janelas secundárias usam carregamento sob demanda.
