@@ -18,6 +18,7 @@ const windowNames = {
   projects: "Meus projetos",
   events: "Eventos",
   skills: "Habilidades",
+  certificates: "Certificados",
   contact: "Contato",
   readme: "LEIA-ME.txt",
   settings: "Propriedades"
@@ -243,7 +244,7 @@ function openLightbox(photo) {
   const image = photo.querySelector("img");
   lightboxImage.src = image.src;
   lightboxImage.alt = image.alt;
-  lightboxCaption.textContent = image.alt;
+  lightboxCaption.textContent = lightboxImage.alt;
   imageLightbox.classList.add("is-open");
   imageLightbox.setAttribute("aria-hidden", "false");
   lightboxClose.focus();
@@ -285,6 +286,10 @@ if (emailLink) {
     }
   });
 }
+
+document.querySelectorAll("[data-certificate]").forEach((button) => {
+  button.addEventListener("click", () => openLightbox(button));
+});
 
 document.querySelectorAll(".timeline-photo").forEach((photo) => {
   photo.addEventListener("click", () => openLightbox(photo));

@@ -81,7 +81,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=contact-3">
+  <link rel="stylesheet" href="styles.css?v=cert-2">
   <noscript><link rel="stylesheet" href="sem-js.css"></noscript>
 </head>
 <body>
@@ -101,6 +101,19 @@
       <p>Wendell Ramos</p>
     </div>
 
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <symbol id="certificates" viewBox="0 0 24 24">
+        <path fill="#101633" d="M1 3h22v16H1z"/>
+        <path fill="#fff6d9" d="M2 4h20v14H2z"/>
+        <path fill="#3155cd" d="M3 5h18v12H3z"/>
+        <path fill="#fff" d="M4 6h16v10H4z"/>
+        <path fill="#18255e" d="M7 8h10v2H7zM6 12h6v1H6zM6 14h4v1H6z"/>
+        <path fill="#b32542" d="M14 15h5v8l-3-2-2 2z"/>
+        <path fill="#a75b18" d="M14 11h5v1h1v5h-1v1h-5v-1h-1v-5h1z"/>
+        <path fill="#ffca45" d="M14 12h5v5h-5z"/>
+        <path fill="#fff5ac" d="M15 13h2v2h-2z"/>
+      </symbol>
+    </svg>
     <section class="desktop-icons" aria-label="Atalhos da área de trabalho">
       <button class="desktop-icon" data-open="about" type="button">
         <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#about"></use></svg>
@@ -117,6 +130,10 @@
       <button class="desktop-icon" data-open="skills" type="button">
         <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#skills"></use></svg>
         <span>Habilidades</span>
+      </button>
+      <button class="desktop-icon" data-open="certificates" type="button">
+        <svg class="pixel-icon" aria-hidden="true"><use href="#certificates"></use></svg>
+        <span>Certificados</span>
       </button>
       <button class="desktop-icon" data-open="contact" type="button">
         <svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#contact"></use></svg>
@@ -167,7 +184,7 @@
           </div>
         </div>
       </div>
-      <footer class="window-status">6 objetos | Clique nos atalhos para explorar</footer>
+      <footer class="window-status">7 objetos | Clique nos atalhos para explorar</footer>
     </section>
 
     <section class="window content-window" data-window="about" aria-label="Sobre mim">
@@ -421,6 +438,46 @@
       </div>
     </section>
 
+    <section class="window events-window" data-window="certificates" aria-label="Certificados">
+      <header class="window-titlebar">
+        <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="#certificates"></use></svg><span>Certificados</span></div>
+        <div class="window-controls">
+          <button data-action="minimize" aria-label="Minimizar">_</button>
+          <button data-action="maximize" aria-label="Maximizar">□</button>
+          <button data-action="close" aria-label="Fechar">×</button>
+        </div>
+      </header>
+      <div class="window-content cert-content">
+        <div class="cert-grid">
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: 1º Hackathon da Empresa Júnior">
+            <img loading="lazy" src="assets/certificados/hackathon.jpg" alt="1º Hackathon da Empresa Júnior | Fatec Presidente Prudente">
+            <span><strong>1º Hackathon da Empresa Júnior</strong><small>Fatec Presidente Prudente</small><small>9 h · mai. 2026</small></span>
+          </button>
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: Desenvolvimento Back-end">
+            <img loading="lazy" src="assets/certificados/backend.webp?v=privado-1" alt="Desenvolvimento Back-end | Toledo Prudente">
+            <span><strong>Desenvolvimento Back-end</strong><small>Toledo Prudente</small><small>420 h · nov. 2026</small></span>
+          </button>
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: Design de Dados">
+            <img loading="lazy" src="assets/certificados/dados.webp?v=privado-1" alt="Design de Dados | Toledo Prudente">
+            <span><strong>Design de Dados</strong><small>Toledo Prudente</small><small>300 h · nov. 2026</small></span>
+          </button>
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: Desenvolvimento Web Front-End">
+            <img loading="lazy" src="assets/certificados/frontend.webp?v=privado-1" alt="Desenvolvimento Web Front-End | Toledo Prudente">
+            <span><strong>Desenvolvimento Web Front-End</strong><small>Toledo Prudente</small><small>240 h · out. 2026</small></span>
+          </button>
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: Suporte em Tecnologia da Informação">
+            <img loading="lazy" src="assets/certificados/suporte.webp?v=privado-1" alt="Suporte em Tecnologia da Informação | Toledo Prudente">
+            <span><strong>Suporte em Tecnologia da Informação</strong><small>Toledo Prudente</small><small>360 h · out. 2026</small></span>
+          </button>
+          <button type="button" class="cert-card" data-certificate aria-label="Ampliar certificado: Toledo Coding Week">
+            <img loading="lazy" src="assets/certificados/coding-week.jpg?v=privado-1" alt="Toledo Coding Week | Toledo Prudente">
+            <span><strong>Toledo Coding Week</strong><small>Toledo Prudente</small><small>8 h · abr. 2024</small></span>
+          </button>
+        </div>
+      </div>
+      <footer class="window-status">6 certificados | Selecione para ampliar</footer>
+    </section>
+
     <section class="window events-window" data-window="events" aria-label="Linha do tempo de eventos">
       <header class="window-titlebar">
         <div class="window-title"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#events"></use></svg><span>Linha do tempo - Eventos</span></div>
@@ -571,10 +628,12 @@
       <div class="notepad-text" tabindex="0" role="region" aria-label="Conteúdo do Leia-me">
         <p>WR PORTFOLIO - WENDELL RAMOS</p>
         <p>============================</p>
-        <p>Abra os atalhos ou use o menu Iniciar. Meu currículo está em Sobre mim.</p>
-        <p>Em Projetos, alterne entre Grade e Lista. Em Eventos, toque nas fotos para ampliá-las.</p>
+        <p>Use os atalhos da área de trabalho ou o menu Iniciar.</p>
+        <p>Sobre mim: veja ou baixe meu currículo.</p>
+        <p>Meus projetos: alterne entre Grade e Lista.</p>
+        <p>Eventos e Certificados: selecione uma foto ou um certificado para ampliar.</p>
         <p>Endereço oficial: <a href="https://wendellramos.com.br/" target="_blank" rel="noreferrer">wendellramos.com.br</a></p>
-        <p>Versão: <span class="portfolio-version">2.0.0</span></p>
+        <p>Versão: <span class="portfolio-version">2.1.0</span></p>
       </div>
     </section>
 
@@ -589,7 +648,7 @@
       </header>
       <div class="window-content settings-content">
         <h2>WR Portfólio</h2>
-        <p>Wendell Ramos · 2.0.0</p>
+        <p>Wendell Ramos · 2.1.0</p>
         <p>HTML, CSS e JavaScript · GitHub Pages</p>
         <p>Resolução da janela: <span id="screen-size"></span></p>
       </div>
@@ -613,6 +672,7 @@
         <button data-open="projects" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#projects"></use></svg> Projetos</button>
         <button data-open="events" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#events"></use></svg> Eventos</button>
         <button data-open="skills" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#skills"></use></svg> Habilidades</button>
+        <button data-open="certificates" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="#certificates"></use></svg> Certificados</button>
         <button data-open="contact" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#contact"></use></svg> Contato</button>
         <div class="start-divider"></div>
         <button data-open="readme" type="button"><svg class="pixel-icon" aria-hidden="true"><use href="assets/icones.svg#readme"></use></svg> Ajuda</button>
@@ -632,14 +692,14 @@
     </footer>
   </main>
 
-  <div class="image-lightbox" id="image-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualizador de foto do evento">
-    <button class="lightbox-close" type="button" aria-label="Fechar foto ampliada">×</button>
+  <div class="image-lightbox" id="image-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualizador de imagens">
+    <button class="lightbox-close" type="button" aria-label="Fechar imagem ampliada">×</button>
     <figure>
       <img alt="">
       <figcaption></figcaption>
     </figure>
   </div>
 
-  <script src="script.js?v=contact-4"></script>
+  <script src="script.js?v=cert-2"></script>
 </body>
 </html>
