@@ -1491,7 +1491,10 @@ h1 strong {
   gap: 7px;
 }
 
-.contact-links a {
+.contact-links :is(a, button) {
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
   display: grid;
   padding: 11px;
   grid-template-columns: 34px minmax(0, 1fr) 14px;
@@ -1503,8 +1506,7 @@ h1 strong {
   text-decoration: none;
 }
 
-.contact-links a:hover,
-.contact-links a:focus-visible {
+.contact-links :is(a, button):is(:hover, :focus-visible) {
   color: #163a8e;
   background: #edf3ff;
   border-color: #5374d0;
@@ -2517,7 +2519,7 @@ h1 strong {
     padding: 14px 12px;
   }
 
-  .contact-links a {
+  .contact-links :is(a, button) {
     grid-template-columns: 34px minmax(0, 1fr) 14px;
     padding: 10px 8px;
   }

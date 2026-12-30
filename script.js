@@ -257,6 +257,35 @@ function closeLightbox() {
   lightboxImage.removeAttribute("src");
 }
 
+const emailLink = document.querySelector('.contact-links a[href^="mailto:"]');
+if (emailLink) {
+  const copy = document.createElement("button");
+  copy.type = "button";
+  copy.append(...emailLink.childNodes);
+  emailLink.replaceWith(copy);
+  const address = copy.querySelector("strong").textContent;
+  const label = copy.querySelector("small");
+  label.setAttribute("aria-live", "polite");
+  const originalLabel = label.textContent;
+  copy.querySelector("b").outerHTML = `
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <rect x="8" y="8" width="13" height="13" rx="2"/>
+      <path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/>
+    </svg>`;
+  let resetLabel;
+  copy.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(address);
+      label.textContent = "E-mail copiado!";
+      clearTimeout(resetLabel);
+      resetLabel = setTimeout(() => { label.textContent = originalLabel; }, 2500);
+    } catch {
+      window.prompt("Copie o endereço de e-mail:", address);
+    }
+  });
+}
+
 document.querySelectorAll(".timeline-photo").forEach((photo) => {
   photo.addEventListener("click", () => openLightbox(photo));
   photo.addEventListener("keydown", (event) => {
